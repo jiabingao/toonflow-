@@ -1,0 +1,38 @@
+[
+  {
+    "itemId": 12,
+    "issueType": "wardrobe_drift,transition_audio,continuity_or_prop",
+    "action": "regenerate",
+    "trackId": 1782810047479,
+    "videoId": 8,
+    "filePath": "/1782784147643/video/6f603617-a36b-45e5-a561-d9455858bb64.mp4",
+    "sourceVideoAbsPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\6f603617-a36b-45e5-a561-d9455858bb64.mp4"
+  },
+  {
+    "itemId": 13,
+    "issueType": "lip_sync,wardrobe_drift,transition_audio,continuity_or_prop",
+    "action": "regenerate",
+    "trackId": 1782810071207,
+    "videoId": 9,
+    "filePath": "/1782784147643/video/99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4",
+    "sourceVideoAbsPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4"
+  },
+  {
+    "itemId": 14,
+    "issueType": "wardrobe_drift,transition_audio,continuity_or_prop,story_logic",
+    "action": "regenerate",
+    "trackId": 1782810093565,
+    "videoId": 10,
+    "filePath": "/1782784147643/video/69680222-4d68-4754-815b-60f16ad772ee.mp4",
+    "sourceVideoAbsPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\69680222-4d68-4754-815b-60f16ad772ee.mp4"
+  },
+  {
+    "itemId": 15,
+    "issueType": "wardrobe_drift,transition_audio,continuity_or_prop",
+    "action": "regenerate",
+    "trackId": 1782810110273,
+    "videoId": 11,
+    "filePath": "/1782784147643/video/43ec1d7d-af34-4cd1-a388-ebea07b75834.mp4",
+    "sourceVideoAbsPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\43ec1d7d-af34-4cd1-a388-ebea07b75834.mp4"
+  }
+]

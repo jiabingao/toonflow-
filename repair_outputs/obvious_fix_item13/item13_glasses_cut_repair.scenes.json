@@ -1,0 +1,16 @@
+{
+  "scenes": [
+    {
+      "index": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 3.208,
+      "duration_seconds": 3.208
+    },
+    {
+      "index": 1,
+      "start_seconds": 3.208,
+      "end_seconds": 6.773,
+      "duration_seconds": 3.565
+    }
+  ]
+}

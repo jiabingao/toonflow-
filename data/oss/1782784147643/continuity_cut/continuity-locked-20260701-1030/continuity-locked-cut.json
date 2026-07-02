@@ -1,0 +1,3108 @@
+{
+  "runId": "continuity-locked-20260701-1030",
+  "policy": "strict",
+  "projectId": 1782784147643,
+  "outputPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\export\\lianzong_full_EP01-EP10_continuity_locked_continuity-locked-20260701-1030.mp4",
+  "workDir": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030",
+  "duration": 1942.371338,
+  "video": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "fps": "63639552/2651927"
+  },
+  "audio": {
+    "codec": "aac",
+    "channels": 2
+  },
+  "shotCount": 134,
+  "lockedShotCount": 134,
+  "keptOriginalShotCount": 0,
+  "scan": {
+    "ok": true,
+    "blackSegments": [],
+    "freezeSegments": []
+  },
+  "shots": [
+    {
+      "globalIndex": 1,
+      "episode": 1,
+      "episodeIndex": 1,
+      "storyboardId": 1,
+      "videoId": 8,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/1/02a2b091-066b-45b9-a49d-380a784c6a8b.jpg",
+      "visualImagePath": "/1782784147643/assets/1/02a2b091-066b-45b9-a49d-380a784c6a8b.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\001_EP01_S01_locked.mp4"
+    },
+    {
+      "globalIndex": 2,
+      "episode": 1,
+      "episodeIndex": 2,
+      "storyboardId": 2,
+      "videoId": 9,
+      "duration": 10.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/1/d39e8534-8edd-450f-a6d5-040f3c7d0d90.jpg",
+      "visualImagePath": "/1782784147643/assets/1/d39e8534-8edd-450f-a6d5-040f3c7d0d90.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\002_EP01_S02_locked.mp4"
+    },
+    {
+      "globalIndex": 3,
+      "episode": 1,
+      "episodeIndex": 3,
+      "storyboardId": 3,
+      "videoId": 10,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/1/34a8bccb-d7ae-45ef-82c2-426b918497d9.jpg",
+      "visualImagePath": "/1782784147643/assets/1/34a8bccb-d7ae-45ef-82c2-426b918497d9.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\003_EP01_S03_locked.mp4"
+    },
+    {
+      "globalIndex": 4,
+      "episode": 1,
+      "episodeIndex": 4,
+      "storyboardId": 4,
+      "videoId": 11,
+      "duration": 11.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/1/4924190f-86ac-41ac-8ac4-f3b490d574c1.jpg",
+      "visualImagePath": "/1782784147643/assets/1/4924190f-86ac-41ac-8ac4-f3b490d574c1.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement"
+      ],
+      "roleNames": [
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\004_EP01_S04_locked.mp4"
+    },
+    {
+      "globalIndex": 5,
+      "episode": 1,
+      "episodeIndex": 5,
+      "storyboardId": 5,
+      "videoId": 12,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/1/2fb26553-1cc6-40a7-88a3-1d10822ca86a.jpg",
+      "visualImagePath": "/1782784147643/assets/1/2fb26553-1cc6-40a7-88a3-1d10822ca86a.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement"
+      ],
+      "roleNames": [
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\005_EP01_S05_locked.mp4"
+    },
+    {
+      "globalIndex": 6,
+      "episode": 1,
+      "episodeIndex": 6,
+      "storyboardId": 6,
+      "videoId": 13,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/1/2dce5395-4867-4d14-9950-b06899ae1410.jpg",
+      "visualImagePath": "/1782784147643/assets/1/2dce5395-4867-4d14-9950-b06899ae1410.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement"
+      ],
+      "roleNames": [
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\006_EP01_S06_locked.mp4"
+    },
+    {
+      "globalIndex": 7,
+      "episode": 1,
+      "episodeIndex": 7,
+      "storyboardId": 7,
+      "videoId": 14,
+      "duration": 9.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/1/c09c8495-eae6-4d68-a7e5-06dc2939f914.jpg",
+      "visualImagePath": "/1782784147643/assets/1/c09c8495-eae6-4d68-a7e5-06dc2939f914.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\007_EP01_S07_locked.mp4"
+    },
+    {
+      "globalIndex": 8,
+      "episode": 1,
+      "episodeIndex": 8,
+      "storyboardId": 8,
+      "videoId": 15,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/1/a1351fcc-e4a2-458a-b6d0-fb876e402020.jpg",
+      "visualImagePath": "/1782784147643/assets/1/a1351fcc-e4a2-458a-b6d0-fb876e402020.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "副导演",
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\008_EP01_S08_locked.mp4"
+    },
+    {
+      "globalIndex": 9,
+      "episode": 1,
+      "episodeIndex": 9,
+      "storyboardId": 9,
+      "videoId": 16,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/1/2120c16d-43fa-4600-bf11-7e84ef544d3c.jpg",
+      "visualImagePath": "/1782784147643/assets/1/2120c16d-43fa-4600-bf11-7e84ef544d3c.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "副导演",
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\009_EP01_S09_locked.mp4"
+    },
+    {
+      "globalIndex": 10,
+      "episode": 1,
+      "episodeIndex": 10,
+      "storyboardId": 10,
+      "videoId": 17,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/1/0a2fae4a-50c7-4ee6-b87f-6cc618a9bfef.jpg",
+      "visualImagePath": "/1782784147643/assets/1/0a2fae4a-50c7-4ee6-b87f-6cc618a9bfef.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "副导演",
+        "剪辑师",
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\010_EP01_S10_locked.mp4"
+    },
+    {
+      "globalIndex": 11,
+      "episode": 1,
+      "episodeIndex": 11,
+      "storyboardId": 11,
+      "videoId": 18,
+      "duration": 10.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/1/0ef8271a-55fc-40cd-8987-f9b69aa7706b.jpg",
+      "visualImagePath": "/1782784147643/assets/1/0ef8271a-55fc-40cd-8987-f9b69aa7706b.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "副导演",
+        "剪辑师",
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\011_EP01_S11_locked.mp4"
+    },
+    {
+      "globalIndex": 12,
+      "episode": 2,
+      "episodeIndex": 1,
+      "storyboardId": 12,
+      "videoId": 19,
+      "duration": 11.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/54856319-a9d5-4148-ab2f-d8c5a96a98d7.jpg",
+      "visualImagePath": "/1782784147643/assets/2/54856319-a9d5-4148-ab2f-d8c5a96a98d7.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\012_EP02_S01_locked.mp4"
+    },
+    {
+      "globalIndex": 13,
+      "episode": 2,
+      "episodeIndex": 2,
+      "storyboardId": 13,
+      "videoId": 20,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/09140db3-4620-4b70-b0fd-3d74f3e5371d.jpg",
+      "visualImagePath": "/1782784147643/assets/2/09140db3-4620-4b70-b0fd-3d74f3e5371d.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\013_EP02_S02_locked.mp4"
+    },
+    {
+      "globalIndex": 14,
+      "episode": 2,
+      "episodeIndex": 3,
+      "storyboardId": 14,
+      "videoId": 21,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/bf0349b0-04ad-4743-8d2d-9e54800950fa.jpg",
+      "visualImagePath": "/1782784147643/assets/2/bf0349b0-04ad-4743-8d2d-9e54800950fa.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\014_EP02_S03_locked.mp4"
+    },
+    {
+      "globalIndex": 15,
+      "episode": 2,
+      "episodeIndex": 4,
+      "storyboardId": 15,
+      "videoId": 22,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/9cde4981-922a-42ed-ae45-4019395f9e7c.jpg",
+      "visualImagePath": "/1782784147643/assets/2/9cde4981-922a-42ed-ae45-4019395f9e7c.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\015_EP02_S04_locked.mp4"
+    },
+    {
+      "globalIndex": 16,
+      "episode": 2,
+      "episodeIndex": 5,
+      "storyboardId": 16,
+      "videoId": 23,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/a666c6b6-4d0e-4ab7-8fe8-4db2da4bbbcc.jpg",
+      "visualImagePath": "/1782784147643/assets/2/a666c6b6-4d0e-4ab7-8fe8-4db2da4bbbcc.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\016_EP02_S05_locked.mp4"
+    },
+    {
+      "globalIndex": 17,
+      "episode": 2,
+      "episodeIndex": 6,
+      "storyboardId": 17,
+      "videoId": 24,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/86345ffb-975c-4b4e-9013-56bdc28bd8ee.jpg",
+      "visualImagePath": "/1782784147643/assets/2/86345ffb-975c-4b4e-9013-56bdc28bd8ee.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset"
+      ],
+      "roleNames": [
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\017_EP02_S06_locked.mp4"
+    },
+    {
+      "globalIndex": 18,
+      "episode": 2,
+      "episodeIndex": 7,
+      "storyboardId": 18,
+      "videoId": 25,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/83353c1b-baee-4140-93cf-659d937ac270.jpg",
+      "visualImagePath": "/1782784147643/assets/2/83353c1b-baee-4140-93cf-659d937ac270.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement"
+      ],
+      "roleNames": [
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\018_EP02_S07_locked.mp4"
+    },
+    {
+      "globalIndex": 19,
+      "episode": 2,
+      "episodeIndex": 8,
+      "storyboardId": 19,
+      "videoId": 26,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/ca7dd20e-37d9-42a1-9702-91092bc727ef.jpg",
+      "visualImagePath": "/1782784147643/assets/2/ca7dd20e-37d9-42a1-9702-91092bc727ef.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement"
+      ],
+      "roleNames": [
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\019_EP02_S08_locked.mp4"
+    },
+    {
+      "globalIndex": 20,
+      "episode": 2,
+      "episodeIndex": 9,
+      "storyboardId": 20,
+      "videoId": 27,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/ccb88b9c-2e7f-41ae-ab57-75b4f77ac8ef.jpg",
+      "visualImagePath": "/1782784147643/assets/2/ccb88b9c-2e7f-41ae-ab57-75b4f77ac8ef.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset"
+      ],
+      "roleNames": [
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\020_EP02_S09_locked.mp4"
+    },
+    {
+      "globalIndex": 21,
+      "episode": 2,
+      "episodeIndex": 10,
+      "storyboardId": 21,
+      "videoId": 28,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/b34bc933-fc6f-4721-8717-2ebdb2abb731.jpg",
+      "visualImagePath": "/1782784147643/assets/2/b34bc933-fc6f-4721-8717-2ebdb2abb731.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement"
+      ],
+      "roleNames": [
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\021_EP02_S10_locked.mp4"
+    },
+    {
+      "globalIndex": 22,
+      "episode": 2,
+      "episodeIndex": 11,
+      "storyboardId": 22,
+      "videoId": 29,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/ef461ed1-a24c-419a-a7c0-7cb9df97cb9e.jpg",
+      "visualImagePath": "/1782784147643/assets/2/ef461ed1-a24c-419a-a7c0-7cb9df97cb9e.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "裴婧淑",
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\022_EP02_S11_locked.mp4"
+    },
+    {
+      "globalIndex": 23,
+      "episode": 2,
+      "episodeIndex": 12,
+      "storyboardId": 23,
+      "videoId": 30,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/1bee7fe8-f738-47f7-8cfb-dd288673b66c.jpg",
+      "visualImagePath": "/1782784147643/assets/2/1bee7fe8-f738-47f7-8cfb-dd288673b66c.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\023_EP02_S12_locked.mp4"
+    },
+    {
+      "globalIndex": 24,
+      "episode": 2,
+      "episodeIndex": 13,
+      "storyboardId": 24,
+      "videoId": 31,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/697c6d3d-d1ad-4377-9c39-4c1ea2071bd7.jpg",
+      "visualImagePath": "/1782784147643/assets/2/697c6d3d-d1ad-4377-9c39-4c1ea2071bd7.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "裴婧淑",
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\024_EP02_S13_locked.mp4"
+    },
+    {
+      "globalIndex": 25,
+      "episode": 2,
+      "episodeIndex": 14,
+      "storyboardId": 25,
+      "videoId": 32,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/ce3fa518-a4bc-4db7-b7ec-a228ce1ea7a1.jpg",
+      "visualImagePath": "/1782784147643/assets/2/ce3fa518-a4bc-4db7-b7ec-a228ce1ea7a1.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\025_EP02_S14_locked.mp4"
+    },
+    {
+      "globalIndex": 26,
+      "episode": 2,
+      "episodeIndex": 15,
+      "storyboardId": 26,
+      "videoId": 33,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/0d45a609-0c1d-4dbe-9811-c406430a1951.jpg",
+      "visualImagePath": "/1782784147643/assets/2/0d45a609-0c1d-4dbe-9811-c406430a1951.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\026_EP02_S15_locked.mp4"
+    },
+    {
+      "globalIndex": 27,
+      "episode": 2,
+      "episodeIndex": 16,
+      "storyboardId": 27,
+      "videoId": 34,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/cf4f61c6-8df6-4b16-8863-7ef925feaa5b.jpg",
+      "visualImagePath": "/1782784147643/assets/2/cf4f61c6-8df6-4b16-8863-7ef925feaa5b.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "裴婧淑",
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\027_EP02_S16_locked.mp4"
+    },
+    {
+      "globalIndex": 28,
+      "episode": 2,
+      "episodeIndex": 17,
+      "storyboardId": 28,
+      "videoId": 35,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/2/664d3d8a-3466-476f-9d68-e65ebd6ab9ae.jpg",
+      "visualImagePath": "/1782784147643/assets/2/664d3d8a-3466-476f-9d68-e65ebd6ab9ae.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\028_EP02_S17_locked.mp4"
+    },
+    {
+      "globalIndex": 29,
+      "episode": 3,
+      "episodeIndex": 1,
+      "storyboardId": 29,
+      "videoId": 36,
+      "duration": 10.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/fc5afcfd-fa6f-4a3e-a88d-790da096fb3f.jpg",
+      "visualImagePath": "/1782784147643/assets/3/fc5afcfd-fa6f-4a3e-a88d-790da096fb3f.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\029_EP03_S01_locked.mp4"
+    },
+    {
+      "globalIndex": 30,
+      "episode": 3,
+      "episodeIndex": 2,
+      "storyboardId": 30,
+      "videoId": 37,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/77429ea0-c17a-4144-a34c-716fa6c5225e.jpg",
+      "visualImagePath": "/1782784147643/assets/3/77429ea0-c17a-4144-a34c-716fa6c5225e.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\030_EP03_S02_locked.mp4"
+    },
+    {
+      "globalIndex": 31,
+      "episode": 3,
+      "episodeIndex": 3,
+      "storyboardId": 31,
+      "videoId": 38,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/ddac2492-acb8-4ebb-bbfc-10765cdea582.jpg",
+      "visualImagePath": "/1782784147643/assets/3/ddac2492-acb8-4ebb-bbfc-10765cdea582.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\031_EP03_S03_locked.mp4"
+    },
+    {
+      "globalIndex": 32,
+      "episode": 3,
+      "episodeIndex": 4,
+      "storyboardId": 32,
+      "videoId": 39,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/323065d1-a592-4ee5-b6b1-4957a90351d0.jpg",
+      "visualImagePath": "/1782784147643/assets/3/323065d1-a592-4ee5-b6b1-4957a90351d0.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\032_EP03_S04_locked.mp4"
+    },
+    {
+      "globalIndex": 33,
+      "episode": 3,
+      "episodeIndex": 5,
+      "storyboardId": 33,
+      "videoId": 40,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/ac28ccef-67f8-4958-9d43-e76c08b4a072.jpg",
+      "visualImagePath": "/1782784147643/assets/3/ac28ccef-67f8-4958-9d43-e76c08b4a072.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\033_EP03_S05_locked.mp4"
+    },
+    {
+      "globalIndex": 34,
+      "episode": 3,
+      "episodeIndex": 6,
+      "storyboardId": 34,
+      "videoId": 41,
+      "duration": 11.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/b070e5c5-3616-46cf-90d2-8c1eb1535b99.jpg",
+      "visualImagePath": "/1782784147643/assets/3/b070e5c5-3616-46cf-90d2-8c1eb1535b99.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\034_EP03_S06_locked.mp4"
+    },
+    {
+      "globalIndex": 35,
+      "episode": 3,
+      "episodeIndex": 7,
+      "storyboardId": 35,
+      "videoId": 42,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/b8490dc9-32ee-4e6d-8a46-ed72ebb6ed51.jpg",
+      "visualImagePath": "/1782784147643/assets/3/b8490dc9-32ee-4e6d-8a46-ed72ebb6ed51.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\035_EP03_S07_locked.mp4"
+    },
+    {
+      "globalIndex": 36,
+      "episode": 3,
+      "episodeIndex": 8,
+      "storyboardId": 36,
+      "videoId": 43,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/61eb0294-3743-4bd4-991b-ddffcecfa907.jpg",
+      "visualImagePath": "/1782784147643/assets/3/61eb0294-3743-4bd4-991b-ddffcecfa907.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "顾怀安",
+        "副导演"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\036_EP03_S08_locked.mp4"
+    },
+    {
+      "globalIndex": 37,
+      "episode": 3,
+      "episodeIndex": 9,
+      "storyboardId": 37,
+      "videoId": 44,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/283003a6-cede-4a94-a8a5-38077c2106c1.jpg",
+      "visualImagePath": "/1782784147643/assets/3/283003a6-cede-4a94-a8a5-38077c2106c1.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\037_EP03_S09_locked.mp4"
+    },
+    {
+      "globalIndex": 38,
+      "episode": 3,
+      "episodeIndex": 10,
+      "storyboardId": 38,
+      "videoId": 45,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/6f91cf60-2130-4ea7-974e-4078ae433d3e.jpg",
+      "visualImagePath": "/1782784147643/assets/3/6f91cf60-2130-4ea7-974e-4078ae433d3e.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\038_EP03_S10_locked.mp4"
+    },
+    {
+      "globalIndex": 39,
+      "episode": 3,
+      "episodeIndex": 11,
+      "storyboardId": 39,
+      "videoId": 46,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/63e4f673-2fd6-4db0-a884-c88567ffb8f1.jpg",
+      "visualImagePath": "/1782784147643/assets/3/63e4f673-2fd6-4db0-a884-c88567ffb8f1.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\039_EP03_S11_locked.mp4"
+    },
+    {
+      "globalIndex": 40,
+      "episode": 3,
+      "episodeIndex": 12,
+      "storyboardId": 40,
+      "videoId": 47,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/2558289a-5e02-47b4-962c-a61bf5d4ee9d.jpg",
+      "visualImagePath": "/1782784147643/assets/3/2558289a-5e02-47b4-962c-a61bf5d4ee9d.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\040_EP03_S12_locked.mp4"
+    },
+    {
+      "globalIndex": 41,
+      "episode": 3,
+      "episodeIndex": 13,
+      "storyboardId": 41,
+      "videoId": 48,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/53c93605-7c4d-439a-92ca-bb66b6ad2b8f.jpg",
+      "visualImagePath": "/1782784147643/assets/3/53c93605-7c4d-439a-92ca-bb66b6ad2b8f.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\041_EP03_S13_locked.mp4"
+    },
+    {
+      "globalIndex": 42,
+      "episode": 3,
+      "episodeIndex": 14,
+      "storyboardId": 42,
+      "videoId": 49,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/e19f54a3-b05f-43a6-b705-696b9a84197a.jpg",
+      "visualImagePath": "/1782784147643/assets/3/e19f54a3-b05f-43a6-b705-696b9a84197a.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\042_EP03_S14_locked.mp4"
+    },
+    {
+      "globalIndex": 43,
+      "episode": 3,
+      "episodeIndex": 15,
+      "storyboardId": 43,
+      "videoId": 50,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/ebe00eed-afb3-499a-a384-412987cfe31b.jpg",
+      "visualImagePath": "/1782784147643/assets/3/ebe00eed-afb3-499a-a384-412987cfe31b.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\043_EP03_S15_locked.mp4"
+    },
+    {
+      "globalIndex": 44,
+      "episode": 3,
+      "episodeIndex": 16,
+      "storyboardId": 44,
+      "videoId": 51,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/7b630816-c99c-4b01-9604-99d1a726606f.jpg",
+      "visualImagePath": "/1782784147643/assets/3/7b630816-c99c-4b01-9604-99d1a726606f.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "顾怀安",
+        "裴婧淑",
+        "副导演"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\044_EP03_S16_locked.mp4"
+    },
+    {
+      "globalIndex": 45,
+      "episode": 3,
+      "episodeIndex": 17,
+      "storyboardId": 45,
+      "videoId": 52,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/d8cb336c-ba43-4414-8db1-b6e4ce83c9fe.jpg",
+      "visualImagePath": "/1782784147643/assets/3/d8cb336c-ba43-4414-8db1-b6e4ce83c9fe.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\045_EP03_S17_locked.mp4"
+    },
+    {
+      "globalIndex": 46,
+      "episode": 3,
+      "episodeIndex": 18,
+      "storyboardId": 46,
+      "videoId": 53,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/3/e7715fee-0dd6-42b2-bdaa-6f06ac83b096.jpg",
+      "visualImagePath": "/1782784147643/assets/3/e7715fee-0dd6-42b2-bdaa-6f06ac83b096.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "姜丹"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\046_EP03_S18_locked.mp4"
+    },
+    {
+      "globalIndex": 47,
+      "episode": 4,
+      "episodeIndex": 1,
+      "storyboardId": 47,
+      "videoId": 54,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/4/7d541dab-0bb2-4c3e-ac25-1984ac87a4bf.jpg",
+      "visualImagePath": "/1782784147643/assets/4/7d541dab-0bb2-4c3e-ac25-1984ac87a4bf.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "EP04 user-confirmed clothing drift and role mismatch",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\047_EP04_S01_locked.mp4"
+    },
+    {
+      "globalIndex": 48,
+      "episode": 4,
+      "episodeIndex": 2,
+      "storyboardId": 48,
+      "videoId": 55,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/4/0d1fb2c7-439c-4d3e-b503-5d794f19b80a.jpg",
+      "visualImagePath": "/1782784147643/assets/4/0d1fb2c7-439c-4d3e-b503-5d794f19b80a.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "EP04 user-confirmed clothing drift and role mismatch",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "裴婧淑",
+        "商卓妍",
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\048_EP04_S02_locked.mp4"
+    },
+    {
+      "globalIndex": 49,
+      "episode": 4,
+      "episodeIndex": 3,
+      "storyboardId": 49,
+      "videoId": 56,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/4/78123a78-2b4a-4773-b881-37060cced9d8.jpg",
+      "visualImagePath": "/1782784147643/assets/4/78123a78-2b4a-4773-b881-37060cced9d8.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "EP04 user-confirmed clothing drift and role mismatch",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\049_EP04_S03_locked.mp4"
+    },
+    {
+      "globalIndex": 50,
+      "episode": 4,
+      "episodeIndex": 4,
+      "storyboardId": 50,
+      "videoId": 57,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/4/cabfc7e2-522f-41d8-a7eb-c2219bdd8b67.jpg",
+      "visualImagePath": "/1782784147643/assets/4/b21ef9a1-786e-4cfe-95e0-6d4c15af63f8.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "EP04 user-confirmed clothing drift and role mismatch",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk",
+        "manual visual override to keep Gu Huaian in white T-shirt continuity"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\050_EP04_S04_locked.mp4"
+    },
+    {
+      "globalIndex": 51,
+      "episode": 4,
+      "episodeIndex": 5,
+      "storyboardId": 51,
+      "videoId": 58,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/4/b21ef9a1-786e-4cfe-95e0-6d4c15af63f8.jpg",
+      "visualImagePath": "/1782784147643/assets/4/b21ef9a1-786e-4cfe-95e0-6d4c15af63f8.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "EP04 user-confirmed clothing drift and role mismatch",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\051_EP04_S05_locked.mp4"
+    },
+    {
+      "globalIndex": 52,
+      "episode": 4,
+      "episodeIndex": 6,
+      "storyboardId": 52,
+      "videoId": 59,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/4/6021010d-be2f-453f-89b2-319769c44093.jpg",
+      "visualImagePath": "/1782784147643/assets/4/6021010d-be2f-453f-89b2-319769c44093.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "EP04 user-confirmed clothing drift and role mismatch",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\052_EP04_S06_locked.mp4"
+    },
+    {
+      "globalIndex": 53,
+      "episode": 4,
+      "episodeIndex": 7,
+      "storyboardId": 53,
+      "videoId": 60,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/4/e9901376-11e0-4bf6-9024-ed228c85b55c.jpg",
+      "visualImagePath": "/1782784147643/assets/4/e9901376-11e0-4bf6-9024-ed228c85b55c.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "EP04 user-confirmed clothing drift and role mismatch",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\053_EP04_S07_locked.mp4"
+    },
+    {
+      "globalIndex": 54,
+      "episode": 4,
+      "episodeIndex": 8,
+      "storyboardId": 54,
+      "videoId": 61,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/4/27afb773-2ffb-47fd-b623-343a99f224ac.jpg",
+      "visualImagePath": "/1782784147643/assets/4/27afb773-2ffb-47fd-b623-343a99f224ac.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "EP04 user-confirmed clothing drift and role mismatch",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\054_EP04_S08_locked.mp4"
+    },
+    {
+      "globalIndex": 55,
+      "episode": 4,
+      "episodeIndex": 9,
+      "storyboardId": 55,
+      "videoId": 62,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/4/09e9af8d-578f-4fef-a300-0707d8382585.jpg",
+      "visualImagePath": "/1782784147643/assets/4/09e9af8d-578f-4fef-a300-0707d8382585.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "EP04 user-confirmed clothing drift and role mismatch",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\055_EP04_S09_locked.mp4"
+    },
+    {
+      "globalIndex": 56,
+      "episode": 5,
+      "episodeIndex": 1,
+      "storyboardId": 56,
+      "videoId": 63,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/ce60bb1a-710d-430b-9c67-531ea5be5134.jpg",
+      "visualImagePath": "/1782784147643/assets/5/ce60bb1a-710d-430b-9c67-531ea5be5134.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\056_EP05_S01_locked.mp4"
+    },
+    {
+      "globalIndex": 57,
+      "episode": 5,
+      "episodeIndex": 2,
+      "storyboardId": 57,
+      "videoId": 64,
+      "duration": 10.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/a30866d7-feef-4c94-9d9b-5ade5466641e.jpg",
+      "visualImagePath": "/1782784147643/assets/5/a30866d7-feef-4c94-9d9b-5ade5466641e.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\057_EP05_S02_locked.mp4"
+    },
+    {
+      "globalIndex": 58,
+      "episode": 5,
+      "episodeIndex": 3,
+      "storyboardId": 58,
+      "videoId": 65,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/1ab5975d-5907-4c94-9c7f-cf862bcbd7b1.jpg",
+      "visualImagePath": "/1782784147643/assets/5/1ab5975d-5907-4c94-9c7f-cf862bcbd7b1.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\058_EP05_S03_locked.mp4"
+    },
+    {
+      "globalIndex": 59,
+      "episode": 5,
+      "episodeIndex": 4,
+      "storyboardId": 59,
+      "videoId": 66,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/783140c5-bbd9-425b-9d6d-adfcf65178fe.jpg",
+      "visualImagePath": "/1782784147643/assets/5/783140c5-bbd9-425b-9d6d-adfcf65178fe.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\059_EP05_S04_locked.mp4"
+    },
+    {
+      "globalIndex": 60,
+      "episode": 5,
+      "episodeIndex": 5,
+      "storyboardId": 60,
+      "videoId": 67,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/f48793f4-58de-4e9c-b26e-e733c850f8e7.jpg",
+      "visualImagePath": "/1782784147643/assets/5/f48793f4-58de-4e9c-b26e-e733c850f8e7.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\060_EP05_S05_locked.mp4"
+    },
+    {
+      "globalIndex": 61,
+      "episode": 5,
+      "episodeIndex": 6,
+      "storyboardId": 61,
+      "videoId": 68,
+      "duration": 8.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/a0f1063d-18b4-45d3-bc24-38613e93017e.jpg",
+      "visualImagePath": "/1782784147643/assets/5/a0f1063d-18b4-45d3-bc24-38613e93017e.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\061_EP05_S06_locked.mp4"
+    },
+    {
+      "globalIndex": 62,
+      "episode": 5,
+      "episodeIndex": 7,
+      "storyboardId": 62,
+      "videoId": 69,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/245d5000-a735-48f1-ba20-3c85a995b6f6.jpg",
+      "visualImagePath": "/1782784147643/assets/5/245d5000-a735-48f1-ba20-3c85a995b6f6.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\062_EP05_S07_locked.mp4"
+    },
+    {
+      "globalIndex": 63,
+      "episode": 5,
+      "episodeIndex": 8,
+      "storyboardId": 63,
+      "videoId": 70,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/1b763fc0-8213-4498-b34b-cebffdc58cea.jpg",
+      "visualImagePath": "/1782784147643/assets/5/1b763fc0-8213-4498-b34b-cebffdc58cea.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\063_EP05_S08_locked.mp4"
+    },
+    {
+      "globalIndex": 64,
+      "episode": 5,
+      "episodeIndex": 9,
+      "storyboardId": 64,
+      "videoId": 71,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/8ff2e267-a8f2-4d4c-b669-0d1d4eb019f7.jpg",
+      "visualImagePath": "/1782784147643/assets/5/8ff2e267-a8f2-4d4c-b669-0d1d4eb019f7.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\064_EP05_S09_locked.mp4"
+    },
+    {
+      "globalIndex": 65,
+      "episode": 5,
+      "episodeIndex": 10,
+      "storyboardId": 65,
+      "videoId": 72,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/40368faa-b1ce-4c4f-889d-3ccbf8ebd35c.jpg",
+      "visualImagePath": "/1782784147643/assets/5/40368faa-b1ce-4c4f-889d-3ccbf8ebd35c.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\065_EP05_S10_locked.mp4"
+    },
+    {
+      "globalIndex": 66,
+      "episode": 5,
+      "episodeIndex": 11,
+      "storyboardId": 66,
+      "videoId": 73,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/1bc2e553-9c9f-4e06-8b68-4421cad90132.jpg",
+      "visualImagePath": "/1782784147643/assets/5/1bc2e553-9c9f-4e06-8b68-4421cad90132.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\066_EP05_S11_locked.mp4"
+    },
+    {
+      "globalIndex": 67,
+      "episode": 5,
+      "episodeIndex": 12,
+      "storyboardId": 67,
+      "videoId": 74,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/08b0579e-7a50-4e80-ac52-2c2faa7f9632.jpg",
+      "visualImagePath": "/1782784147643/assets/5/08b0579e-7a50-4e80-ac52-2c2faa7f9632.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "裴婧淑",
+        "商卓妍",
+        "顾怀安"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\067_EP05_S12_locked.mp4"
+    },
+    {
+      "globalIndex": 68,
+      "episode": 5,
+      "episodeIndex": 13,
+      "storyboardId": 68,
+      "videoId": 75,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/933ec45f-9cf7-4b7b-9a3c-384eb2f11bac.jpg",
+      "visualImagePath": "/1782784147643/assets/5/933ec45f-9cf7-4b7b-9a3c-384eb2f11bac.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\068_EP05_S13_locked.mp4"
+    },
+    {
+      "globalIndex": 69,
+      "episode": 5,
+      "episodeIndex": 14,
+      "storyboardId": 69,
+      "videoId": 76,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/cee318ce-1f91-464a-b744-583a4d3f9e84.jpg",
+      "visualImagePath": "/1782784147643/assets/5/cee318ce-1f91-464a-b744-583a4d3f9e84.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\069_EP05_S14_locked.mp4"
+    },
+    {
+      "globalIndex": 70,
+      "episode": 5,
+      "episodeIndex": 15,
+      "storyboardId": 70,
+      "videoId": 77,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/9dcaac07-0c6d-4d76-b3d9-fca7f16cb055.jpg",
+      "visualImagePath": "/1782784147643/assets/5/9dcaac07-0c6d-4d76-b3d9-fca7f16cb055.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\070_EP05_S15_locked.mp4"
+    },
+    {
+      "globalIndex": 71,
+      "episode": 5,
+      "episodeIndex": 16,
+      "storyboardId": 71,
+      "videoId": 78,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/5/619952ad-c20d-4332-be50-39052972227a.jpg",
+      "visualImagePath": "/1782784147643/assets/5/619952ad-c20d-4332-be50-39052972227a.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\071_EP05_S16_locked.mp4"
+    },
+    {
+      "globalIndex": 72,
+      "episode": 6,
+      "episodeIndex": 1,
+      "storyboardId": 72,
+      "videoId": 79,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/6/3c5f2b8a-b3cd-4f59-82fe-90ab8b282730.jpg",
+      "visualImagePath": "/1782784147643/assets/6/3c5f2b8a-b3cd-4f59-82fe-90ab8b282730.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\072_EP06_S01_locked.mp4"
+    },
+    {
+      "globalIndex": 73,
+      "episode": 6,
+      "episodeIndex": 2,
+      "storyboardId": 73,
+      "videoId": 80,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/6/c23578ad-ab25-47d5-b60f-67c7498d34c9.jpg",
+      "visualImagePath": "/1782784147643/assets/6/c23578ad-ab25-47d5-b60f-67c7498d34c9.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\073_EP06_S02_locked.mp4"
+    },
+    {
+      "globalIndex": 74,
+      "episode": 6,
+      "episodeIndex": 3,
+      "storyboardId": 74,
+      "videoId": 81,
+      "duration": 10.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/6/4a1cb35a-f4ed-46c2-8098-7aac9efb38c9.jpg",
+      "visualImagePath": "/1782784147643/assets/6/4a1cb35a-f4ed-46c2-8098-7aac9efb38c9.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\074_EP06_S03_locked.mp4"
+    },
+    {
+      "globalIndex": 75,
+      "episode": 6,
+      "episodeIndex": 4,
+      "storyboardId": 75,
+      "videoId": 82,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/6/f757ce54-9a65-481b-b84f-e8abac58c644.jpg",
+      "visualImagePath": "/1782784147643/assets/6/f757ce54-9a65-481b-b84f-e8abac58c644.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\075_EP06_S04_locked.mp4"
+    },
+    {
+      "globalIndex": 76,
+      "episode": 6,
+      "episodeIndex": 5,
+      "storyboardId": 76,
+      "videoId": 83,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/6/9fcdd10a-1269-4e59-aaf7-a9358b18fb70.jpg",
+      "visualImagePath": "/1782784147643/assets/6/9fcdd10a-1269-4e59-aaf7-a9358b18fb70.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\076_EP06_S05_locked.mp4"
+    },
+    {
+      "globalIndex": 77,
+      "episode": 6,
+      "episodeIndex": 6,
+      "storyboardId": 77,
+      "videoId": 84,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/6/7b9ffa13-17c9-4df9-95e4-67327310283e.jpg",
+      "visualImagePath": "/1782784147643/assets/6/7b9ffa13-17c9-4df9-95e4-67327310283e.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\077_EP06_S06_locked.mp4"
+    },
+    {
+      "globalIndex": 78,
+      "episode": 6,
+      "episodeIndex": 7,
+      "storyboardId": 78,
+      "videoId": 85,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/6/34a44b17-98df-4a5e-b272-e7078bdc0b8d.jpg",
+      "visualImagePath": "/1782784147643/assets/6/34a44b17-98df-4a5e-b272-e7078bdc0b8d.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\078_EP06_S07_locked.mp4"
+    },
+    {
+      "globalIndex": 79,
+      "episode": 6,
+      "episodeIndex": 8,
+      "storyboardId": 79,
+      "videoId": 86,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/6/3b326493-a874-46d3-87ac-ea483d91df5a.jpg",
+      "visualImagePath": "/1782784147643/assets/6/3b326493-a874-46d3-87ac-ea483d91df5a.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\079_EP06_S08_locked.mp4"
+    },
+    {
+      "globalIndex": 80,
+      "episode": 6,
+      "episodeIndex": 9,
+      "storyboardId": 80,
+      "videoId": 87,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/6/08c04c4e-4759-421b-bf9d-3f977351b46f.jpg",
+      "visualImagePath": "/1782784147643/assets/6/08c04c4e-4759-421b-bf9d-3f977351b46f.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\080_EP06_S09_locked.mp4"
+    },
+    {
+      "globalIndex": 81,
+      "episode": 6,
+      "episodeIndex": 10,
+      "storyboardId": 81,
+      "videoId": 88,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/6/c325da07-f2bb-4ef8-8d15-52f5238f8c84.jpg",
+      "visualImagePath": "/1782784147643/assets/6/c325da07-f2bb-4ef8-8d15-52f5238f8c84.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\081_EP06_S10_locked.mp4"
+    },
+    {
+      "globalIndex": 82,
+      "episode": 6,
+      "episodeIndex": 11,
+      "storyboardId": 82,
+      "videoId": 89,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/6/6cb42af2-11ad-4404-b087-5c5b673ec26f.jpg",
+      "visualImagePath": "/1782784147643/assets/6/6cb42af2-11ad-4404-b087-5c5b673ec26f.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\082_EP06_S11_locked.mp4"
+    },
+    {
+      "globalIndex": 83,
+      "episode": 6,
+      "episodeIndex": 12,
+      "storyboardId": 83,
+      "videoId": 90,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/6/fd60f576-c082-4f8b-9bee-3a9af34bbc73.jpg",
+      "visualImagePath": "/1782784147643/assets/6/fd60f576-c082-4f8b-9bee-3a9af34bbc73.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\083_EP06_S12_locked.mp4"
+    },
+    {
+      "globalIndex": 84,
+      "episode": 6,
+      "episodeIndex": 13,
+      "storyboardId": 84,
+      "videoId": 91,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/6/bb6f8505-d966-4f55-801f-f2e6a104a5c3.jpg",
+      "visualImagePath": "/1782784147643/assets/6/bb6f8505-d966-4f55-801f-f2e6a104a5c3.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\084_EP06_S13_locked.mp4"
+    },
+    {
+      "globalIndex": 85,
+      "episode": 6,
+      "episodeIndex": 14,
+      "storyboardId": 85,
+      "videoId": 92,
+      "duration": 8.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/6/942f7892-fa97-45ab-bd09-09bf804557d4.jpg",
+      "visualImagePath": "/1782784147643/assets/6/942f7892-fa97-45ab-bd09-09bf804557d4.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\085_EP06_S14_locked.mp4"
+    },
+    {
+      "globalIndex": 86,
+      "episode": 7,
+      "episodeIndex": 1,
+      "storyboardId": 86,
+      "videoId": 93,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/7/49371e48-05a5-4542-9cf3-8c5df58c5f73.jpg",
+      "visualImagePath": "/1782784147643/assets/7/49371e48-05a5-4542-9cf3-8c5df58c5f73.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\086_EP07_S01_locked.mp4"
+    },
+    {
+      "globalIndex": 87,
+      "episode": 7,
+      "episodeIndex": 2,
+      "storyboardId": 87,
+      "videoId": 94,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/7/a5173faa-523d-402c-84d2-52b856821df0.jpg",
+      "visualImagePath": "/1782784147643/assets/7/a5173faa-523d-402c-84d2-52b856821df0.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\087_EP07_S02_locked.mp4"
+    },
+    {
+      "globalIndex": 88,
+      "episode": 7,
+      "episodeIndex": 3,
+      "storyboardId": 88,
+      "videoId": 95,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/7/46a3f6f9-a56c-438a-ab43-e1622c4fd070.jpg",
+      "visualImagePath": "/1782784147643/assets/7/46a3f6f9-a56c-438a-ab43-e1622c4fd070.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\088_EP07_S03_locked.mp4"
+    },
+    {
+      "globalIndex": 89,
+      "episode": 7,
+      "episodeIndex": 4,
+      "storyboardId": 89,
+      "videoId": 96,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/7/411b19b0-f746-4fec-934d-a947a28aa215.jpg",
+      "visualImagePath": "/1782784147643/assets/7/411b19b0-f746-4fec-934d-a947a28aa215.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\089_EP07_S04_locked.mp4"
+    },
+    {
+      "globalIndex": 90,
+      "episode": 7,
+      "episodeIndex": 5,
+      "storyboardId": 90,
+      "videoId": 97,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/7/49f0c6e6-ea31-4790-85b0-8bfe529813c3.jpg",
+      "visualImagePath": "/1782784147643/assets/7/49f0c6e6-ea31-4790-85b0-8bfe529813c3.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\090_EP07_S05_locked.mp4"
+    },
+    {
+      "globalIndex": 91,
+      "episode": 7,
+      "episodeIndex": 6,
+      "storyboardId": 91,
+      "videoId": 98,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/7/23e8d6c8-d29f-4631-bec2-c112e7e61cd9.jpg",
+      "visualImagePath": "/1782784147643/assets/7/23e8d6c8-d29f-4631-bec2-c112e7e61cd9.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\091_EP07_S06_locked.mp4"
+    },
+    {
+      "globalIndex": 92,
+      "episode": 7,
+      "episodeIndex": 7,
+      "storyboardId": 92,
+      "videoId": 99,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/7/3ba3b698-c492-4a37-9849-34b225acfe08.jpg",
+      "visualImagePath": "/1782784147643/assets/7/3ba3b698-c492-4a37-9849-34b225acfe08.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\092_EP07_S07_locked.mp4"
+    },
+    {
+      "globalIndex": 93,
+      "episode": 7,
+      "episodeIndex": 8,
+      "storyboardId": 93,
+      "videoId": 100,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/7/3da452ae-e47d-4b63-82e8-44468948b494.jpg",
+      "visualImagePath": "/1782784147643/assets/7/3da452ae-e47d-4b63-82e8-44468948b494.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\093_EP07_S08_locked.mp4"
+    },
+    {
+      "globalIndex": 94,
+      "episode": 7,
+      "episodeIndex": 9,
+      "storyboardId": 94,
+      "videoId": 101,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/7/30393d5b-9645-4207-af5b-5cf13b6384e0.jpg",
+      "visualImagePath": "/1782784147643/assets/7/30393d5b-9645-4207-af5b-5cf13b6384e0.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\094_EP07_S09_locked.mp4"
+    },
+    {
+      "globalIndex": 95,
+      "episode": 7,
+      "episodeIndex": 10,
+      "storyboardId": 95,
+      "videoId": 102,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/7/42acea05-b1eb-4ad4-86ac-d6073b673afd.jpg",
+      "visualImagePath": "/1782784147643/assets/7/42acea05-b1eb-4ad4-86ac-d6073b673afd.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\095_EP07_S10_locked.mp4"
+    },
+    {
+      "globalIndex": 96,
+      "episode": 7,
+      "episodeIndex": 11,
+      "storyboardId": 96,
+      "videoId": 103,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/7/7a976b48-214c-4c43-a924-5e57cd877a9c.jpg",
+      "visualImagePath": "/1782784147643/assets/7/7a976b48-214c-4c43-a924-5e57cd877a9c.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\096_EP07_S11_locked.mp4"
+    },
+    {
+      "globalIndex": 97,
+      "episode": 7,
+      "episodeIndex": 12,
+      "storyboardId": 97,
+      "videoId": 104,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/7/8dc6c191-207e-4517-8179-2626be48012d.jpg",
+      "visualImagePath": "/1782784147643/assets/7/8dc6c191-207e-4517-8179-2626be48012d.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师",
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\097_EP07_S12_locked.mp4"
+    },
+    {
+      "globalIndex": 98,
+      "episode": 7,
+      "episodeIndex": 13,
+      "storyboardId": 98,
+      "videoId": 105,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/7/11438eb8-512e-482d-8ee8-0563242de8e3.jpg",
+      "visualImagePath": "/1782784147643/assets/7/11438eb8-512e-482d-8ee8-0563242de8e3.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师",
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\098_EP07_S13_locked.mp4"
+    },
+    {
+      "globalIndex": 99,
+      "episode": 7,
+      "episodeIndex": 14,
+      "storyboardId": 99,
+      "videoId": 106,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/7/a74fb3de-b2b1-4a64-acaf-af108375bd6d.jpg",
+      "visualImagePath": "/1782784147643/assets/7/a74fb3de-b2b1-4a64-acaf-af108375bd6d.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师",
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\099_EP07_S14_locked.mp4"
+    },
+    {
+      "globalIndex": 100,
+      "episode": 8,
+      "episodeIndex": 1,
+      "storyboardId": 100,
+      "videoId": 107,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/8/8c0c940d-dde8-4dbc-9ad7-43b419af525f.jpg",
+      "visualImagePath": "/1782784147643/assets/8/8c0c940d-dde8-4dbc-9ad7-43b419af525f.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\100_EP08_S01_locked.mp4"
+    },
+    {
+      "globalIndex": 101,
+      "episode": 8,
+      "episodeIndex": 2,
+      "storyboardId": 101,
+      "videoId": 108,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/8/73abefc6-1a31-4bbe-9cf6-71d193a2af37.jpg",
+      "visualImagePath": "/1782784147643/assets/8/73abefc6-1a31-4bbe-9cf6-71d193a2af37.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\101_EP08_S02_locked.mp4"
+    },
+    {
+      "globalIndex": 102,
+      "episode": 8,
+      "episodeIndex": 3,
+      "storyboardId": 102,
+      "videoId": 109,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/8/d58e1f49-b775-437d-a0a1-80826747b226.jpg",
+      "visualImagePath": "/1782784147643/assets/8/d58e1f49-b775-437d-a0a1-80826747b226.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\102_EP08_S03_locked.mp4"
+    },
+    {
+      "globalIndex": 103,
+      "episode": 8,
+      "episodeIndex": 4,
+      "storyboardId": 103,
+      "videoId": 110,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/8/9173a6e1-6633-47d7-bba4-07690d14e3e5.jpg",
+      "visualImagePath": "/1782784147643/assets/8/9173a6e1-6633-47d7-bba4-07690d14e3e5.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\103_EP08_S04_locked.mp4"
+    },
+    {
+      "globalIndex": 104,
+      "episode": 8,
+      "episodeIndex": 5,
+      "storyboardId": 104,
+      "videoId": 111,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/8/8dd7b9bc-d075-40d5-adb8-a103471296d5.jpg",
+      "visualImagePath": "/1782784147643/assets/8/8dd7b9bc-d075-40d5-adb8-a103471296d5.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\104_EP08_S05_locked.mp4"
+    },
+    {
+      "globalIndex": 105,
+      "episode": 8,
+      "episodeIndex": 6,
+      "storyboardId": 105,
+      "videoId": 112,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/8/655f9577-9206-43d8-94b5-f509b93f2834.jpg",
+      "visualImagePath": "/1782784147643/assets/8/655f9577-9206-43d8-94b5-f509b93f2834.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\105_EP08_S06_locked.mp4"
+    },
+    {
+      "globalIndex": 106,
+      "episode": 8,
+      "episodeIndex": 7,
+      "storyboardId": 106,
+      "videoId": 113,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/8/0cbb57a8-6b96-4a12-98d4-4aac622aa3b9.jpg",
+      "visualImagePath": "/1782784147643/assets/8/0cbb57a8-6b96-4a12-98d4-4aac622aa3b9.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\106_EP08_S07_locked.mp4"
+    },
+    {
+      "globalIndex": 107,
+      "episode": 8,
+      "episodeIndex": 8,
+      "storyboardId": 107,
+      "videoId": 114,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/8/92a92d94-4621-41c1-8da6-8a430f414e98.jpg",
+      "visualImagePath": "/1782784147643/assets/8/92a92d94-4621-41c1-8da6-8a430f414e98.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\107_EP08_S08_locked.mp4"
+    },
+    {
+      "globalIndex": 108,
+      "episode": 8,
+      "episodeIndex": 9,
+      "storyboardId": 108,
+      "videoId": 115,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/8/d330cd3b-a975-4c76-8a64-daf2cda2f19d.jpg",
+      "visualImagePath": "/1782784147643/assets/8/d330cd3b-a975-4c76-8a64-daf2cda2f19d.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\108_EP08_S09_locked.mp4"
+    },
+    {
+      "globalIndex": 109,
+      "episode": 8,
+      "episodeIndex": 10,
+      "storyboardId": 109,
+      "videoId": 116,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/8/61b03159-6277-4b00-ad30-460319d351fe.jpg",
+      "visualImagePath": "/1782784147643/assets/8/61b03159-6277-4b00-ad30-460319d351fe.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\109_EP08_S10_locked.mp4"
+    },
+    {
+      "globalIndex": 110,
+      "episode": 8,
+      "episodeIndex": 11,
+      "storyboardId": 110,
+      "videoId": 117,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/8/fcbbf9ad-b8a3-4445-9c35-a36218691300.jpg",
+      "visualImagePath": "/1782784147643/assets/8/fcbbf9ad-b8a3-4445-9c35-a36218691300.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\110_EP08_S11_locked.mp4"
+    },
+    {
+      "globalIndex": 111,
+      "episode": 8,
+      "episodeIndex": 12,
+      "storyboardId": 111,
+      "videoId": 118,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/8/1c2871fc-10f2-428d-a218-d19132531bbb.jpg",
+      "visualImagePath": "/1782784147643/assets/8/1c2871fc-10f2-428d-a218-d19132531bbb.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\111_EP08_S12_locked.mp4"
+    },
+    {
+      "globalIndex": 112,
+      "episode": 8,
+      "episodeIndex": 13,
+      "storyboardId": 112,
+      "videoId": 119,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/8/44bd3e66-7cf6-418a-ac1e-1bf5a58b295a.jpg",
+      "visualImagePath": "/1782784147643/assets/8/44bd3e66-7cf6-418a-ac1e-1bf5a58b295a.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\112_EP08_S13_locked.mp4"
+    },
+    {
+      "globalIndex": 113,
+      "episode": 8,
+      "episodeIndex": 14,
+      "storyboardId": 113,
+      "videoId": 120,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/8/a20b3ae3-ac1f-4ebd-9b88-e51edf009372.jpg",
+      "visualImagePath": "/1782784147643/assets/8/a20b3ae3-ac1f-4ebd-9b88-e51edf009372.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\113_EP08_S14_locked.mp4"
+    },
+    {
+      "globalIndex": 114,
+      "episode": 8,
+      "episodeIndex": 15,
+      "storyboardId": 114,
+      "videoId": 121,
+      "duration": 12.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/8/e63e3584-987a-4848-8a06-3ecbefa5dada.jpg",
+      "visualImagePath": "/1782784147643/assets/8/e63e3584-987a-4848-8a06-3ecbefa5dada.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "顾怀安",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\114_EP08_S15_locked.mp4"
+    },
+    {
+      "globalIndex": 115,
+      "episode": 9,
+      "episodeIndex": 1,
+      "storyboardId": 115,
+      "videoId": 122,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/9/05d92a97-7849-4bf0-82a6-21fc855ebae1.jpg",
+      "visualImagePath": "/1782784147643/assets/9/05d92a97-7849-4bf0-82a6-21fc855ebae1.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\115_EP09_S01_locked.mp4"
+    },
+    {
+      "globalIndex": 116,
+      "episode": 9,
+      "episodeIndex": 2,
+      "storyboardId": 116,
+      "videoId": 123,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/9/461be02a-1414-4808-87bc-c864dad008ca.jpg",
+      "visualImagePath": "/1782784147643/assets/9/461be02a-1414-4808-87bc-c864dad008ca.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\116_EP09_S02_locked.mp4"
+    },
+    {
+      "globalIndex": 117,
+      "episode": 9,
+      "episodeIndex": 3,
+      "storyboardId": 117,
+      "videoId": 124,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/9/b6773c84-50ba-4349-ab34-6d433840042b.jpg",
+      "visualImagePath": "/1782784147643/assets/9/b6773c84-50ba-4349-ab34-6d433840042b.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\117_EP09_S03_locked.mp4"
+    },
+    {
+      "globalIndex": 118,
+      "episode": 9,
+      "episodeIndex": 4,
+      "storyboardId": 118,
+      "videoId": 125,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/9/97a8d8e4-6fce-4e08-8d3b-3aa8c582b86d.jpg",
+      "visualImagePath": "/1782784147643/assets/9/97a8d8e4-6fce-4e08-8d3b-3aa8c582b86d.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\118_EP09_S04_locked.mp4"
+    },
+    {
+      "globalIndex": 119,
+      "episode": 9,
+      "episodeIndex": 5,
+      "storyboardId": 119,
+      "videoId": 126,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/9/f6ebdb32-3622-406c-966a-f4ec513fee32.jpg",
+      "visualImagePath": "/1782784147643/assets/9/f6ebdb32-3622-406c-966a-f4ec513fee32.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\119_EP09_S05_locked.mp4"
+    },
+    {
+      "globalIndex": 120,
+      "episode": 9,
+      "episodeIndex": 6,
+      "storyboardId": 120,
+      "videoId": 127,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/9/94644f67-5215-42a7-96dc-53b40111827c.jpg",
+      "visualImagePath": "/1782784147643/assets/9/94644f67-5215-42a7-96dc-53b40111827c.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\120_EP09_S06_locked.mp4"
+    },
+    {
+      "globalIndex": 121,
+      "episode": 9,
+      "episodeIndex": 7,
+      "storyboardId": 121,
+      "videoId": 128,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/9/d66dc6bc-a1e9-4ea9-8588-7bd90c65640e.jpg",
+      "visualImagePath": "/1782784147643/assets/9/d66dc6bc-a1e9-4ea9-8588-7bd90c65640e.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\121_EP09_S07_locked.mp4"
+    },
+    {
+      "globalIndex": 122,
+      "episode": 9,
+      "episodeIndex": 8,
+      "storyboardId": 122,
+      "videoId": 129,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/9/58fd5924-3755-4860-a065-606faf43a691.jpg",
+      "visualImagePath": "/1782784147643/assets/9/58fd5924-3755-4860-a065-606faf43a691.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\122_EP09_S08_locked.mp4"
+    },
+    {
+      "globalIndex": 123,
+      "episode": 9,
+      "episodeIndex": 9,
+      "storyboardId": 123,
+      "videoId": 130,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/9/9b707ed5-efa7-4dc6-8116-1294fe6374f5.jpg",
+      "visualImagePath": "/1782784147643/assets/9/9b707ed5-efa7-4dc6-8116-1294fe6374f5.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\123_EP09_S09_locked.mp4"
+    },
+    {
+      "globalIndex": 124,
+      "episode": 9,
+      "episodeIndex": 10,
+      "storyboardId": 124,
+      "videoId": 131,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/9/d105a93c-1ee7-40b8-bee8-2823d317b744.jpg",
+      "visualImagePath": "/1782784147643/assets/9/d105a93c-1ee7-40b8-bee8-2823d317b744.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\124_EP09_S10_locked.mp4"
+    },
+    {
+      "globalIndex": 125,
+      "episode": 10,
+      "episodeIndex": 1,
+      "storyboardId": 125,
+      "videoId": 132,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/10/da76a3af-cd1d-4c28-9e5f-037a8e8e7f8c.jpg",
+      "visualImagePath": "/1782784147643/assets/10/da76a3af-cd1d-4c28-9e5f-037a8e8e7f8c.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\125_EP10_S01_locked.mp4"
+    },
+    {
+      "globalIndex": 126,
+      "episode": 10,
+      "episodeIndex": 2,
+      "storyboardId": 126,
+      "videoId": 133,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/10/bc1358c6-facb-438c-8886-5b2771a81940.jpg",
+      "visualImagePath": "/1782784147643/assets/10/bc1358c6-facb-438c-8886-5b2771a81940.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\126_EP10_S02_locked.mp4"
+    },
+    {
+      "globalIndex": 127,
+      "episode": 10,
+      "episodeIndex": 3,
+      "storyboardId": 127,
+      "videoId": 134,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/10/ba3f5ba0-bf6f-4220-ba9c-99280e16d44e.jpg",
+      "visualImagePath": "/1782784147643/assets/10/ba3f5ba0-bf6f-4220-ba9c-99280e16d44e.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\127_EP10_S03_locked.mp4"
+    },
+    {
+      "globalIndex": 128,
+      "episode": 10,
+      "episodeIndex": 4,
+      "storyboardId": 128,
+      "videoId": 135,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/10/6beaa88c-0c79-4ae5-b624-82828e57602d.jpg",
+      "visualImagePath": "/1782784147643/assets/10/6beaa88c-0c79-4ae5-b624-82828e57602d.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\128_EP10_S04_locked.mp4"
+    },
+    {
+      "globalIndex": 129,
+      "episode": 10,
+      "episodeIndex": 5,
+      "storyboardId": 129,
+      "videoId": 136,
+      "duration": 14.122667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/10/68295c79-248f-4cfb-bf29-63f551666ad5.jpg",
+      "visualImagePath": "/1782784147643/assets/10/68295c79-248f-4cfb-bf29-63f551666ad5.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\129_EP10_S05_locked.mp4"
+    },
+    {
+      "globalIndex": 130,
+      "episode": 10,
+      "episodeIndex": 6,
+      "storyboardId": 130,
+      "videoId": 137,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/10/89556ffc-abc8-4c43-b145-141bb3532375.jpg",
+      "visualImagePath": "/1782784147643/assets/10/89556ffc-abc8-4c43-b145-141bb3532375.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\130_EP10_S06_locked.mp4"
+    },
+    {
+      "globalIndex": 131,
+      "episode": 10,
+      "episodeIndex": 7,
+      "storyboardId": 131,
+      "videoId": 138,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/10/f1660274-d4dd-4e13-8d67-85b89c818943.jpg",
+      "visualImagePath": "/1782784147643/assets/10/f1660274-d4dd-4e13-8d67-85b89c818943.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\131_EP10_S07_locked.mp4"
+    },
+    {
+      "globalIndex": 132,
+      "episode": 10,
+      "episodeIndex": 8,
+      "storyboardId": 132,
+      "videoId": 139,
+      "duration": 13.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/10/074428f8-5964-46db-9c65-ad073ac35de4.jpg",
+      "visualImagePath": "/1782784147643/assets/10/074428f8-5964-46db-9c65-ad073ac35de4.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\132_EP10_S08_locked.mp4"
+    },
+    {
+      "globalIndex": 133,
+      "episode": 10,
+      "episodeIndex": 9,
+      "storyboardId": 133,
+      "videoId": 140,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/10/8f79708c-86fc-43e4-94a7-c1a1dc30e09e.jpg",
+      "visualImagePath": "/1782784147643/assets/10/8f79708c-86fc-43e4-94a7-c1a1dc30e09e.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\133_EP10_S09_locked.mp4"
+    },
+    {
+      "globalIndex": 134,
+      "episode": 10,
+      "episodeIndex": 10,
+      "storyboardId": 134,
+      "videoId": 141,
+      "duration": 15.162667,
+      "mode": "continuity_locked_storyboard",
+      "imagePath": "/1782784147643/assets/10/0f1d0ca3-f7f0-4484-a426-137b7079327d.jpg",
+      "visualImagePath": "/1782784147643/assets/10/0f1d0ca3-f7f0-4484-a426-137b7079327d.jpg",
+      "reasons": [
+        "strict policy: lock every visual frame to storyboard asset",
+        "dialogue or narration can cause wrong lip movement",
+        "multi-character shot can cause speaker/standing-position mismatch",
+        "crowded role binding can duplicate or swap characters",
+        "control-room/staff shot has known speaker mismatch risk"
+      ],
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "segmentPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\continuity_cut\\continuity-locked-20260701-1030\\segments\\134_EP10_S10_locked.mp4"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "runId": 2,
+  "itemId": 36,
+  "projectId": 1782784147643,
+  "sourceVideoAbsPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\a84f27d6-b859-4532-bfb0-701ed4667d91.mp4",
+  "outputAbsPath": "",
+  "itemAction": "regenerate",
+  "issueType": "wardrobe_drift,transition_audio,continuity_or_prop,story_logic",
+  "proposalJson": {
+    "trackId": 1782829114824,
+    "scriptId": 2,
+    "selectedVideoId": 21,
+    "selectedVideoPath": "/1782784147643/video/a84f27d6-b859-4532-bfb0-701ed4667d91.mp4",
+    "storyboardIds": [
+      14
+    ],
+    "action": "regenerate",
+    "issues": [
+      {
+        "type": "wardrobe_drift",
+        "severity": "high",
+        "action": "prompt_anchor_regenerate",
+        "reason": "Character wardrobe or accessory consistency needs a locked anchor.",
+        "capabilities": [
+          "frame_sampler",
+          "face_tracker",
+          "visual_qa"
+        ]
+      },
+      {
+        "type": "transition_audio",
+        "severity": "medium",
+        "action": "edit",
+        "reason": "Continuity can often be repaired with transitions, black frames, empty shots, and audio smoothing.",
+        "capabilities": [
+          "scene_detect",
+          "video_stitch",
+          "audio_energy",
+          "audio_mixer",
+          "color_grade"
+        ]
+      },
+      {
+        "type": "continuity_or_prop",
+        "severity": "high",
+        "action": "bridge_or_regenerate",
+        "reason": "Missing action beat, impossible prop placement, duplicated character, or continuity jump.",
+        "capabilities": [
+          "video_understand",
+          "composition_validator",
+          "cinematic_pipeline_director"
+        ]
+      },
+      {
+        "type": "story_logic",
+        "severity": "medium",
+        "action": "prompt_rewrite_or_regenerate",
+        "reason": "Scene staging logic should be rewritten before regeneration.",
+        "capabilities": [
+          "video_understand",
+          "cinematic_pipeline_director"
+        ]
+      }
+    ],
+    "promptPatch": "真人都市电影摄影，真人实拍质感，当代中国都市，电影级色彩科学，自然光与实用光源调度，浅景深，手持呼吸感或稳定器流动，电影颗粒质感，视频动态优化，非CG非渲染。\n\n使用角色参考：[2, role, 姜丹]、[6, role, 副导演]；使用场景参考：[10, scene, 节目组监控间]。保持姜丹与副导演的脸型、发型、服装、体态连续一致，场景保持节目组监控间真实布局：多块监视屏、操作台、键盘、耳机、散落纸张、咖啡杯、椅轮、冷白屏幕光与顶灯混合照明。只保留姜丹、副导演和少量必要工作人员，不添加无关人物。\n\n13秒连续镜头，不切镜。画幅16:9，真人电影剧照质感，手持轻微呼吸感结合缓慢推进，浅景深，焦点随姜丹指尖与屏幕内容转移；屏幕冷光照亮人物侧脸，顶灯为柔和冷白补光，暗部保留细节，高光不过曝，真实皮肤毛孔、细纹、自然发丝和衣料褶皱可见。\n\n镜头开始于监控间大屏弹幕区特写，三行弹幕文字逐行点亮：『拖鞋哥过气了吧？』『他是不是有隐藏关系？』『节目组敢这么拍？』，连续滴答声配合文字亮起；最后停在“隐藏关系”四个字，四字被界面单独放大一拍并短暂锁定，发出轻微界面锁定声。姜丹的指尖从画面边缘慢慢抬起，冷静、克制，指尖悬停在屏幕前。\n\n镜头俯拍微推，姜丹指尖准确敲在“隐藏关系”四个字上，指腹停留一瞬，发出清脆指尖敲击屏面声；副导演顺着她的手看向屏幕，身体微微前倾，周围工作人员停下操作，键盘声戛然而止，监控间空气突然紧绷。\n\n镜头继续缓慢推进到姜丹中近景，焦点从屏幕文字转移到姜丹侧脸，她转头看向工作人员，眼神锐利但声音压低，说：『查他旧资料。』副导演在旁边压低身形等待指令，椅轮轻轻滑动一声。整体情绪从网络质疑的嘈杂，推进到节目组内部发现线索的紧张压迫。\n\n禁止CG感、禁止动画感、禁止过度磨皮、禁止塑料假人感、禁止肢体畸形、禁止水印、禁止字幕条、禁止LOGO、禁止边框、禁止分屏、禁止多余人物、禁止无关现代广告元素。\n画面风格和类型: 言情, realpeople_modern_city, 高清画质, 电影感构图, 单镜头完整连续画面, 16:9\n生成一张用于视频生产的分镜图。画面必须严格对应当前分镜，不要扩写其它剧情，不要混入无关角色。\n参考图绑定:\n@图1 为角色「姜丹」参考图；用途：锁定人物身份、脸型、发型、服装与体态。描述：女性，恋综导演，常戴耳麦站在监控台前，神情精明果断，冷光下显得强势敏锐。。原提示词摘要：女性真人都市人物肖像系列，角色名称姜丹，真人实拍摄影，棚拍柔光，中灰无缝背景纸，人物参考板排版，\ncharacter portrait series, live-action photography, studio soft lighting, seamless grey backdrop, character reference sheet,\n同一画面从左至右并排：近景特写+正面全身+侧面全身+背面全身，\n都市干练型亚洲女性面孔，利落面部轮廓、清晰但不宽大的下颌角、结构明确的面中、偏长眼型、尖锐内眼角、微扬眼尾、...\n@图2 为角色「副导演」参考图；用途：锁定人物身份、脸型、发型、服装与体态。描述：男性，节目组副导演，常在监控间盯数据与机位调度，穿工作装，神态紧张谨慎。。原提示词摘要：男性真人都市人物肖像系列，真人实拍摄影，棚拍柔光，中灰无缝背景纸，人物参考板排版，\ncharacter portrait series, live-action photography, studio soft lighting, seamless grey backdrop, character reference sheet,\n同一画面从左至右并排：近景特写+正面全身+侧面全身+背面全身，\n节目组副导演气质，长期在监控间盯数据与机位调度的紧张谨慎状态，亚洲男性面孔，清瘦利落的面部结构，颧骨清晰，下颌线干净但不过...\n@图3 为场景「节目组监控间」参考图；用途：锁定空间结构、陈设、时代与环境语义。描述：冷白灯照亮的导播监控室，墙面布满多块屏幕、弹幕数据与热度曲线，主控台设备密集。。原提示词摘要：真人都市场景全景摄影，单张广角全景，非3D渲染非CG非建模，\n室内场景，中国当代都市真实节目组导播监控间，\n冬季，深夜，室外无雨但窗外城市冷雾微弱，\n天花板冷白LED灯管自上方均匀排列照亮主控台，墙面监看屏幕发出低亮度冷蓝面光，设备指示灯形成细小红绿光点，光的方向和色温可追溯、非全局均匀光，\n广角24-28mm镜头、全景深f/8-f/11、空间纵深完整、前景到后景全部清晰，\n前景半开的隔音门框与一角凌乱线缆形成画框元素、中景密集主控台、调音台、切换台、键盘、耳机、对讲机、纸杯与便签残留，后景整面监控屏墙与玻璃隔断外...\n当前分镜:\n项目: 恋综\n分组: 3\n时长: 13秒\n| 序号 | 画面描述 | 时长 | 景别 | 运镜 | 台词 | 音效 |\n|------|------|------|------|------|------|------|\n| 1 | 弹幕区三行文字逐行点亮，最后一行停住；“隐藏关系”四个字被单独放大一拍，姜丹的指尖慢慢抬起。 | 5 | 特写 | 缓推 | 观众甲弹幕：『拖鞋哥过气了吧？』<br>观众乙弹幕：『他是不是有隐藏关系？』<br>观众丙弹幕：『节目组敢这么拍？』 | 音效：连续滴答声、界面锁定声 |\n| 2 | 姜丹指尖敲在“隐藏关系”四个字上，指腹停了一瞬；副导演顺着她的手看过去，工作人员也停下操作。 | 4 | 近景 | 俯拍微推 | | 音效：指尖敲击屏面声 |\n| 3 | 姜丹转头看向工作人员，语气压低，副导演身体微微前倾。 | 4 | 中近景 | 缓推 | 姜丹说：『查他旧资料。』 | 音效：椅轮轻响 |\n构图与连续性要求:\n1. 单镜头、单画幅、无宫格、无拼贴、无分屏、无字幕、无水印、无文字说明。\n2. 参考图只作为人物身份、服装、场景结构和道具尺度的约束，禁止把参考图界面、边框、多视角排版复制进成片。\n3. 人物必须使用参考图中的同一身份、脸型、发型、服饰状态和体态比例；远景也要保持人物与场景融合自然，不能像抠图。\n4. 道具尺度遵循真实透视，不夸张放大；除非分镜明确要求特写，否则不要让道具遮挡主体。\n5. 场景必须与参考图空间一致，只根据当前分镜改变机位、景别、人物动作和情绪。\n6. 只呈现当前分镜首帧最关键的一瞬，动作清晰、叙事可读、画面干净。\nRepair constraints:\nBind the visible speaker to the dialogue; only the speaking character moves lips.\nKeep face, hair, wardrobe, accessories, body count, and prop physics consistent.\nUse smooth first-frame and last-frame continuity with previous and next shots.\nUse physically plausible object placement; suitcase stays on the floor, never hanging on wall or door.\nNegative: duplicated person, wrong speaker, vanished glasses, outfit color drift, sudden character teleport.\nDesign a soft transition or insert a brief black card / empty shot where continuity jumps.",
+    "capabilities": [
+      "audio_energy",
+      "audio_mixer",
+      "cinematic_pipeline_director",
+      "color_grade",
+      "composition_validator",
+      "face_tracker",
+      "frame_sampler",
+      "scene_detect",
+      "video_stitch",
+      "video_understand",
+      "visual_qa"
+    ],
+    "editDecision": null,
+    "regeneratePayload": {
+      "trackId": 1782829114824,
+      "storyboardIds": [
+        14
+      ],
+      "prompt": "真人都市电影摄影，真人实拍质感，当代中国都市，电影级色彩科学，自然光与实用光源调度，浅景深，手持呼吸感或稳定器流动，电影颗粒质感，视频动态优化，非CG非渲染。\n\n使用角色参考：[2, role, 姜丹]、[6, role, 副导演]；使用场景参考：[10, scene, 节目组监控间]。保持姜丹与副导演的脸型、发型、服装、体态连续一致，场景保持节目组监控间真实布局：多块监视屏、操作台、键盘、耳机、散落纸张、咖啡杯、椅轮、冷白屏幕光与顶灯混合照明。只保留姜丹、副导演和少量必要工作人员，不添加无关人物。\n\n13秒连续镜头，不切镜。画幅16:9，真人电影剧照质感，手持轻微呼吸感结合缓慢推进，浅景深，焦点随姜丹指尖与屏幕内容转移；屏幕冷光照亮人物侧脸，顶灯为柔和冷白补光，暗部保留细节，高光不过曝，真实皮肤毛孔、细纹、自然发丝和衣料褶皱可见。\n\n镜头开始于监控间大屏弹幕区特写，三行弹幕文字逐行点亮：『拖鞋哥过气了吧？』『他是不是有隐藏关系？』『节目组敢这么拍？』，连续滴答声配合文字亮起；最后停在“隐藏关系”四个字，四字被界面单独放大一拍并短暂锁定，发出轻微界面锁定声。姜丹的指尖从画面边缘慢慢抬起，冷静、克制，指尖悬停在屏幕前。\n\n镜头俯拍微推，姜丹指尖准确敲在“隐藏关系”四个字上，指腹停留一瞬，发出清脆指尖敲击屏面声；副导演顺着她的手看向屏幕，身体微微前倾，周围工作人员停下操作，键盘声戛然而止，监控间空气突然紧绷。\n\n镜头继续缓慢推进到姜丹中近景，焦点从屏幕文字转移到姜丹侧脸，她转头看向工作人员，眼神锐利但声音压低，说：『查他旧资料。』副导演在旁边压低身形等待指令，椅轮轻轻滑动一声。整体情绪从网络质疑的嘈杂，推进到节目组内部发现线索的紧张压迫。\n\n禁止CG感、禁止动画感、禁止过度磨皮、禁止塑料假人感、禁止肢体畸形、禁止水印、禁止字幕条、禁止LOGO、禁止边框、禁止分屏、禁止多余人物、禁止无关现代广告元素。\n画面风格和类型: 言情, realpeople_modern_city, 高清画质, 电影感构图, 单镜头完整连续画面, 16:9\n生成一张用于视频生产的分镜图。画面必须严格对应当前分镜，不要扩写其它剧情，不要混入无关角色。\n参考图绑定:\n@图1 为角色「姜丹」参考图；用途：锁定人物身份、脸型、发型、服装与体态。描述：女性，恋综导演，常戴耳麦站在监控台前，神情精明果断，冷光下显得强势敏锐。。原提示词摘要：女性真人都市人物肖像系列，角色名称姜丹，真人实拍摄影，棚拍柔光，中灰无缝背景纸，人物参考板排版，\ncharacter portrait series, live-action photography, studio soft lighting, seamless grey backdrop, character reference sheet,\n同一画面从左至右并排：近景特写+正面全身+侧面全身+背面全身，\n都市干练型亚洲女性面孔，利落面部轮廓、清晰但不宽大的下颌角、结构明确的面中、偏长眼型、尖锐内眼角、微扬眼尾、...\n@图2 为角色「副导演」参考图；用途：锁定人物身份、脸型、发型、服装与体态。描述：男性，节目组副导演，常在监控间盯数据与机位调度，穿工作装，神态紧张谨慎。。原提示词摘要：男性真人都市人物肖像系列，真人实拍摄影，棚拍柔光，中灰无缝背景纸，人物参考板排版，\ncharacter portrait series, live-action photography, studio soft lighting, seamless grey backdrop, character reference sheet,\n同一画面从左至右并排：近景特写+正面全身+侧面全身+背面全身，\n节目组副导演气质，长期在监控间盯数据与机位调度的紧张谨慎状态，亚洲男性面孔，清瘦利落的面部结构，颧骨清晰，下颌线干净但不过...\n@图3 为场景「节目组监控间」参考图；用途：锁定空间结构、陈设、时代与环境语义。描述：冷白灯照亮的导播监控室，墙面布满多块屏幕、弹幕数据与热度曲线，主控台设备密集。。原提示词摘要：真人都市场景全景摄影，单张广角全景，非3D渲染非CG非建模，\n室内场景，中国当代都市真实节目组导播监控间，\n冬季，深夜，室外无雨但窗外城市冷雾微弱，\n天花板冷白LED灯管自上方均匀排列照亮主控台，墙面监看屏幕发出低亮度冷蓝面光，设备指示灯形成细小红绿光点，光的方向和色温可追溯、非全局均匀光，\n广角24-28mm镜头、全景深f/8-f/11、空间纵深完整、前景到后景全部清晰，\n前景半开的隔音门框与一角凌乱线缆形成画框元素、中景密集主控台、调音台、切换台、键盘、耳机、对讲机、纸杯与便签残留，后景整面监控屏墙与玻璃隔断外...\n当前分镜:\n项目: 恋综\n分组: 3\n时长: 13秒\n| 序号 | 画面描述 | 时长 | 景别 | 运镜 | 台词 | 音效 |\n|------|------|------|------|------|------|------|\n| 1 | 弹幕区三行文字逐行点亮，最后一行停住；“隐藏关系”四个字被单独放大一拍，姜丹的指尖慢慢抬起。 | 5 | 特写 | 缓推 | 观众甲弹幕：『拖鞋哥过气了吧？』<br>观众乙弹幕：『他是不是有隐藏关系？』<br>观众丙弹幕：『节目组敢这么拍？』 | 音效：连续滴答声、界面锁定声 |\n| 2 | 姜丹指尖敲在“隐藏关系”四个字上，指腹停了一瞬；副导演顺着她的手看过去，工作人员也停下操作。 | 4 | 近景 | 俯拍微推 | | 音效：指尖敲击屏面声 |\n| 3 | 姜丹转头看向工作人员，语气压低，副导演身体微微前倾。 | 4 | 中近景 | 缓推 | 姜丹说：『查他旧资料。』 | 音效：椅轮轻响 |\n构图与连续性要求:\n1. 单镜头、单画幅、无宫格、无拼贴、无分屏、无字幕、无水印、无文字说明。\n2. 参考图只作为人物身份、服装、场景结构和道具尺度的约束，禁止把参考图界面、边框、多视角排版复制进成片。\n3. 人物必须使用参考图中的同一身份、脸型、发型、服饰状态和体态比例；远景也要保持人物与场景融合自然，不能像抠图。\n4. 道具尺度遵循真实透视，不夸张放大；除非分镜明确要求特写，否则不要让道具遮挡主体。\n5. 场景必须与参考图空间一致，只根据当前分镜改变机位、景别、人物动作和情绪。\n6. 只呈现当前分镜首帧最关键的一瞬，动作清晰、叙事可读、画面干净。\nRepair constraints:\nBind the visible speaker to the dialogue; only the speaking character moves lips.\nKeep face, hair, wardrobe, accessories, body count, and prop physics consistent.\nUse smooth first-frame and last-frame continuity with previous and next shots.\nUse physically plausible object placement; suitcase stays on the floor, never hanging on wall or door.\nNegative: duplicated person, wrong speaker, vanished glasses, outfit color drift, sudden character teleport.\nDesign a soft transition or insert a brief black card / empty shot where continuity jumps.",
+      "duration": 13,
+      "reason": "wardrobe_drift,transition_audio,continuity_or_prop,story_logic",
+      "modelSystem": "Toonflow current project video model; OpenMontage only supplies prompt/reference strategy."
+    }
+  },
+  "storyboardContext": {
+    "id": 14,
+    "scriptId": 2,
+    "prompt": "画面风格和类型: 言情, realpeople_modern_city, 高清画质, 电影感构图, 单镜头完整连续画面, 16:9\n生成一张用于视频生产的分镜图。画面必须严格对应当前分镜，不要扩写其它剧情，不要混入无关角色。\n参考图绑定:\n@图1 为角色「姜丹」参考图；用途：锁定人物身份、脸型、发型、服装与体态。描述：女性，恋综导演，常戴耳麦站在监控台前，神情精明果断，冷光下显得强势敏锐。。原提示词摘要：女性真人都市人物肖像系列，角色名称姜丹，真人实拍摄影，棚拍柔光，中灰无缝背景纸，人物参考板排版，\ncharacter portrait series, live-action photography, studio soft lighting, seamless grey backdrop, character reference sheet,\n同一画面从左至右并排：近景特写+正面全身+侧面全身+背面全身，\n都市干练型亚洲女性面孔，利落面部轮廓、清晰但不宽大的下颌角、结构明确的面中、偏长眼型、尖锐内眼角、微扬眼尾、...\n@图2 为角色「副导演」参考图；用途：锁定人物身份、脸型、发型、服装与体态。描述：男性，节目组副导演，常在监控间盯数据与机位调度，穿工作装，神态紧张谨慎。。原提示词摘要：男性真人都市人物肖像系列，真人实拍摄影，棚拍柔光，中灰无缝背景纸，人物参考板排版，\ncharacter portrait series, live-action photography, studio soft lighting, seamless grey backdrop, character reference sheet,\n同一画面从左至右并排：近景特写+正面全身+侧面全身+背面全身，\n节目组副导演气质，长期在监控间盯数据与机位调度的紧张谨慎状态，亚洲男性面孔，清瘦利落的面部结构，颧骨清晰，下颌线干净但不过...\n@图3 为场景「节目组监控间」参考图；用途：锁定空间结构、陈设、时代与环境语义。描述：冷白灯照亮的导播监控室，墙面布满多块屏幕、弹幕数据与热度曲线，主控台设备密集。。原提示词摘要：真人都市场景全景摄影，单张广角全景，非3D渲染非CG非建模，\n室内场景，中国当代都市真实节目组导播监控间，\n冬季，深夜，室外无雨但窗外城市冷雾微弱，\n天花板冷白LED灯管自上方均匀排列照亮主控台，墙面监看屏幕发出低亮度冷蓝面光，设备指示灯形成细小红绿光点，光的方向和色温可追溯、非全局均匀光，\n广角24-28mm镜头、全景深f/8-f/11、空间纵深完整、前景到后景全部清晰，\n前景半开的隔音门框与一角凌乱线缆形成画框元素、中景密集主控台、调音台、切换台、键盘、耳机、对讲机、纸杯与便签残留，后景整面监控屏墙与玻璃隔断外...\n当前分镜:\n项目: 恋综\n分组: 3\n时长: 13秒\n| 序号 | 画面描述 | 时长 | 景别 | 运镜 | 台词 | 音效 |\n|------|------|------|------|------|------|------|\n| 1 | 弹幕区三行文字逐行点亮，最后一行停住；“隐藏关系”四个字被单独放大一拍，姜丹的指尖慢慢抬起。 | 5 | 特写 | 缓推 | 观众甲弹幕：『拖鞋哥过气了吧？』<br>观众乙弹幕：『他是不是有隐藏关系？』<br>观众丙弹幕：『节目组敢这么拍？』 | 音效：连续滴答声、界面锁定声 |\n| 2 | 姜丹指尖敲在“隐藏关系”四个字上，指腹停了一瞬；副导演顺着她的手看过去，工作人员也停下操作。 | 4 | 近景 | 俯拍微推 | | 音效：指尖敲击屏面声 |\n| 3 | 姜丹转头看向工作人员，语气压低，副导演身体微微前倾。 | 4 | 中近景 | 缓推 | 姜丹说：『查他旧资料。』 | 音效：椅轮轻响 |\n构图与连续性要求:\n1. 单镜头、单画幅、无宫格、无拼贴、无分屏、无字幕、无水印、无文字说明。\n2. 参考图只作为人物身份、服装、场景结构和道具尺度的约束，禁止把参考图界面、边框、多视角排版复制进成片。\n3. 人物必须使用参考图中的同一身份、脸型、发型、服饰状态和体态比例；远景也要保持人物与场景融合自然，不能像抠图。\n4. 道具尺度遵循真实透视，不夸张放大；除非分镜明确要求特写，否则不要让道具遮挡主体。\n5. 场景必须与参考图空间一致，只根据当前分镜改变机位、景别、人物动作和情绪。\n6. 只呈现当前分镜首帧最关键的一瞬，动作清晰、叙事可读、画面干净。",
+    "filePath": "/1782784147643/assets/2/bf0349b0-04ad-4743-8d2d-9e54800950fa.jpg",
+    "duration": "13",
+    "state": "已完成",
+    "trackId": 1782829114824,
+    "reason": "",
+    "track": "3",
+    "videoDesc": "| 序号 | 画面描述 | 时长 | 景别 | 运镜 | 台词 | 音效 |\n|------|------|------|------|------|------|------|\n| 1 | 弹幕区三行文字逐行点亮，最后一行停住；“隐藏关系”四个字被单独放大一拍，姜丹的指尖慢慢抬起。 | 5 | 特写 | 缓推 | 观众甲弹幕：『拖鞋哥过气了吧？』<br>观众乙弹幕：『他是不是有隐藏关系？』<br>观众丙弹幕：『节目组敢这么拍？』 | 音效：连续滴答声、界面锁定声 |\n| 2 | 姜丹指尖敲在“隐藏关系”四个字上，指腹停了一瞬；副导演顺着她的手看过去，工作人员也停下操作。 | 4 | 近景 | 俯拍微推 |  | 音效：指尖敲击屏面声 |\n| 3 | 姜丹转头看向工作人员，语气压低，副导演身体微微前倾。 | 4 | 中近景 | 缓推 | 姜丹说：『查他旧资料。』 | 音效：椅轮轻响 |",
+    "shouldGenerateImage": 1,
+    "projectId": 1782784147643,
+    "flowId": null,
+    "index": 2,
+    "createTime": 1782829114892
+  },
+  "trackContext": {
+    "id": 1782829114824,
+    "videoId": 21,
+    "projectId": 1782784147643,
+    "scriptId": 2,
+    "state": "已完成",
+    "reason": null,
+    "prompt": "真人都市电影摄影，真人实拍质感，当代中国都市，电影级色彩科学，自然光与实用光源调度，浅景深，手持呼吸感或稳定器流动，电影颗粒质感，视频动态优化，非CG非渲染。\n\n使用角色参考：[2, role, 姜丹]、[6, role, 副导演]；使用场景参考：[10, scene, 节目组监控间]。保持姜丹与副导演的脸型、发型、服装、体态连续一致，场景保持节目组监控间真实布局：多块监视屏、操作台、键盘、耳机、散落纸张、咖啡杯、椅轮、冷白屏幕光与顶灯混合照明。只保留姜丹、副导演和少量必要工作人员，不添加无关人物。\n\n13秒连续镜头，不切镜。画幅16:9，真人电影剧照质感，手持轻微呼吸感结合缓慢推进，浅景深，焦点随姜丹指尖与屏幕内容转移；屏幕冷光照亮人物侧脸，顶灯为柔和冷白补光，暗部保留细节，高光不过曝，真实皮肤毛孔、细纹、自然发丝和衣料褶皱可见。\n\n镜头开始于监控间大屏弹幕区特写，三行弹幕文字逐行点亮：『拖鞋哥过气了吧？』『他是不是有隐藏关系？』『节目组敢这么拍？』，连续滴答声配合文字亮起；最后停在“隐藏关系”四个字，四字被界面单独放大一拍并短暂锁定，发出轻微界面锁定声。姜丹的指尖从画面边缘慢慢抬起，冷静、克制，指尖悬停在屏幕前。\n\n镜头俯拍微推，姜丹指尖准确敲在“隐藏关系”四个字上，指腹停留一瞬，发出清脆指尖敲击屏面声；副导演顺着她的手看向屏幕，身体微微前倾，周围工作人员停下操作，键盘声戛然而止，监控间空气突然紧绷。\n\n镜头继续缓慢推进到姜丹中近景，焦点从屏幕文字转移到姜丹侧脸，她转头看向工作人员，眼神锐利但声音压低，说：『查他旧资料。』副导演在旁边压低身形等待指令，椅轮轻轻滑动一声。整体情绪从网络质疑的嘈杂，推进到节目组内部发现线索的紧张压迫。\n\n禁止CG感、禁止动画感、禁止过度磨皮、禁止塑料假人感、禁止肢体畸形、禁止水印、禁止字幕条、禁止LOGO、禁止边框、禁止分屏、禁止多余人物、禁止无关现代广告元素。",
+    "selectVideoId": null,
+    "duration": 13
+  },
+  "workDir": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_36"
+}

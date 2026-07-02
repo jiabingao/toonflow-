@@ -1,0 +1,108 @@
+[
+  {
+    "itemId": 12,
+    "videoId": 8,
+    "issueType": "wardrobe_drift,transition_audio,continuity_or_prop",
+    "planAction": "regenerate",
+    "executorStatus": "edited_ready",
+    "editableFixed": [
+      "??/????/BGM?????"
+    ],
+    "mustRegenerate": [
+      "????",
+      "?????/??????"
+    ],
+    "tools": [
+      "visual_qa",
+      "frame_sampler",
+      "scene_detect",
+      "audio_energy",
+      "video_stitch",
+      "ffmpeg_repair_clip",
+      "color_grade"
+    ],
+    "repaired": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\openmontage_multi_error_demo\\item_12\\repaired_item_12_video_8.mp4",
+    "compare": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\openmontage_multi_error_demo\\item_12\\compare_item_12.mp4",
+    "resultJson": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\openmontage_multi_error_demo\\item_12\\result.json"
+  },
+  {
+    "itemId": 13,
+    "videoId": 9,
+    "issueType": "lip_sync,wardrobe_drift,transition_audio,continuity_or_prop",
+    "planAction": "regenerate",
+    "executorStatus": "edited_ready",
+    "editableFixed": [
+      "??/????/BGM?????"
+    ],
+    "mustRegenerate": [
+      "????",
+      "?????/??????",
+      "??/???????? Wav2Lip ??????"
+    ],
+    "tools": [
+      "visual_qa",
+      "frame_sampler",
+      "scene_detect",
+      "audio_energy",
+      "video_stitch",
+      "ffmpeg_repair_clip",
+      "color_grade"
+    ],
+    "repaired": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\openmontage_multi_error_demo\\item_13\\repaired_item_13_video_9.mp4",
+    "compare": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\openmontage_multi_error_demo\\item_13\\compare_item_13.mp4",
+    "resultJson": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\openmontage_multi_error_demo\\item_13\\result.json"
+  },
+  {
+    "itemId": 14,
+    "videoId": 10,
+    "issueType": "wardrobe_drift,transition_audio,continuity_or_prop,story_logic",
+    "planAction": "regenerate",
+    "executorStatus": "edited_ready",
+    "editableFixed": [
+      "??/????/BGM?????"
+    ],
+    "mustRegenerate": [
+      "????",
+      "?????/??????",
+      "??????"
+    ],
+    "tools": [
+      "visual_qa",
+      "frame_sampler",
+      "scene_detect",
+      "audio_energy",
+      "video_stitch",
+      "ffmpeg_repair_clip",
+      "color_grade"
+    ],
+    "repaired": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\openmontage_multi_error_demo\\item_14\\repaired_item_14_video_10.mp4",
+    "compare": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\openmontage_multi_error_demo\\item_14\\compare_item_14.mp4",
+    "resultJson": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\openmontage_multi_error_demo\\item_14\\result.json"
+  },
+  {
+    "itemId": 15,
+    "videoId": 11,
+    "issueType": "wardrobe_drift,transition_audio,continuity_or_prop",
+    "planAction": "regenerate",
+    "executorStatus": "edited_ready",
+    "editableFixed": [
+      "??/????/BGM?????"
+    ],
+    "mustRegenerate": [
+      "????",
+      "?????/??????"
+    ],
+    "tools": [
+      "visual_qa",
+      "frame_sampler",
+      "scene_detect",
+      "audio_energy",
+      "video_stitch",
+      "ffmpeg_repair_clip",
+      "color_grade"
+    ],
+    "repaired": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\openmontage_multi_error_demo\\item_15\\repaired_item_15_video_11.mp4",
+    "compare": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\openmontage_multi_error_demo\\item_15\\compare_item_15.mp4",
+    "resultJson": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\openmontage_multi_error_demo\\item_15\\result.json"
+  }
+]

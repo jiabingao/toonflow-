@@ -1,0 +1,771 @@
+{
+  "success": true,
+  "status": "edited_ready",
+  "toolPreflight": {
+    "ffmpeg": "C:\\Users\\16436\\AppData\\Local\\Programs\\ffmpeg\\bin\\ffmpeg.EXE",
+    "ffprobe": "C:\\Users\\16436\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1.1-full_build\\bin\\ffprobe.EXE",
+    "tools": {
+      "frame_sampler": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "analysis",
+        "runtime": "local",
+        "installInstructions": "Install FFmpeg: https://ffmpeg.org/download.html"
+      },
+      "scene_detect": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "analysis",
+        "runtime": "local",
+        "installInstructions": "FFmpeg is required. For better detection install PySceneDetect:\npip install scenedetect[opencv]"
+      },
+      "visual_qa": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "analysis",
+        "runtime": "local",
+        "installInstructions": "Install FFmpeg: https://ffmpeg.org/download.html"
+      },
+      "audio_energy": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "analysis",
+        "runtime": "local",
+        "installInstructions": "Install ffmpeg:\n  Windows: winget install ffmpeg\n  macOS: brew install ffmpeg\n  Linux: sudo apt install ffmpeg"
+      },
+      "video_stitch": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "video_post",
+        "runtime": "local",
+        "installInstructions": "Install FFmpeg: https://ffmpeg.org/download.html\nWindows: winget install FFmpeg\nmacOS: brew install ffmpeg\nLinux: sudo apt install ffmpeg"
+      },
+      "video_trimmer": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "video_post",
+        "runtime": "local",
+        "installInstructions": "Install FFmpeg: https://ffmpeg.org/download.html\nWindows: winget install FFmpeg\nmacOS: brew install ffmpeg\nLinux: sudo apt install ffmpeg"
+      },
+      "audio_mixer": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "audio_processing",
+        "runtime": "local",
+        "installInstructions": "FFmpeg is required. pydub is optional for advanced mixing:\npip install pydub"
+      },
+      "lip_sync": {
+        "status": "unavailable",
+        "provider": "wav2lip",
+        "capability": "avatar",
+        "runtime": "local_gpu",
+        "installInstructions": "Option 1: pip install wav2lip (if available)\nOption 2: Clone https://github.com/Rudrabha/Wav2Lip and set WAV2LIP_PATH env var\nRequires: PyTorch with CUDA, ffmpeg"
+      },
+      "transcriber": {
+        "status": "unavailable",
+        "provider": "whisperx",
+        "capability": "analysis",
+        "runtime": "local",
+        "installInstructions": "pip install faster-whisper  # CPU mode\npip install faster-whisper[gpu]  # GPU mode (requires CUDA)\npip install whisperx  # For diarization support"
+      },
+      "color_grade": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "enhancement",
+        "runtime": "local",
+        "installInstructions": "Install FFmpeg: https://ffmpeg.org/download.html"
+      }
+    }
+  },
+  "toolRuns": [
+    {
+      "tool": "visual_qa",
+      "inputs": {
+        "operation": "probe",
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4"
+      },
+      "required": true,
+      "success": true,
+      "status": "available",
+      "data": {
+        "operation": "probe",
+        "input": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4",
+        "duration": 10.122667,
+        "file_size_mb": 5.6,
+        "has_audio": true,
+        "width": 1280,
+        "height": 720,
+        "pixel_format": "yuv420p",
+        "video_codec": "h264",
+        "frame_rate": "24/1",
+        "audio_codec": "aac",
+        "sample_rate": "24000",
+        "channels": 2,
+        "validation_issues": [],
+        "validation_passed": true
+      },
+      "artifacts": [],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.11,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "visual_qa",
+      "inputs": {
+        "operation": "review",
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4",
+        "output_dir": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review"
+      },
+      "required": false,
+      "success": true,
+      "status": "available",
+      "data": {
+        "operation": "review",
+        "input": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4",
+        "frame_count": 5,
+        "frames": [
+          {
+            "timestamp": 1.0,
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review\\frame_1_0s.jpg"
+          },
+          {
+            "timestamp": 2.53066675,
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review\\frame_2_5s.jpg"
+          },
+          {
+            "timestamp": 5.0613335,
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review\\frame_5_1s.jpg"
+          },
+          {
+            "timestamp": 7.59200025,
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review\\frame_7_6s.jpg"
+          },
+          {
+            "timestamp": 9.122667,
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review\\frame_9_1s.jpg"
+          }
+        ]
+      },
+      "artifacts": [
+        "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review\\frame_1_0s.jpg",
+        "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review\\frame_2_5s.jpg",
+        "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review\\frame_5_1s.jpg",
+        "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review\\frame_7_6s.jpg",
+        "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review\\frame_9_1s.jpg"
+      ],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.82,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "frame_sampler",
+      "inputs": {
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4",
+        "strategy": "count",
+        "count": 5,
+        "output_dir": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_frames"
+      },
+      "required": false,
+      "success": true,
+      "status": "available",
+      "data": {
+        "strategy": "count",
+        "frame_count": 5,
+        "frames": [
+          {
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_frames\\frame_0001.jpg",
+            "timestamp_seconds": 0.0,
+            "index": 0
+          },
+          {
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_frames\\frame_0002.jpg",
+            "timestamp_seconds": 2.025,
+            "index": 1
+          },
+          {
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_frames\\frame_0003.jpg",
+            "timestamp_seconds": 4.049,
+            "index": 2
+          },
+          {
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_frames\\frame_0004.jpg",
+            "timestamp_seconds": 6.074,
+            "index": 3
+          },
+          {
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_frames\\frame_0005.jpg",
+            "timestamp_seconds": 8.098,
+            "index": 4
+          }
+        ],
+        "output_dir": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_frames"
+      },
+      "artifacts": [
+        "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_frames"
+      ],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.33,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "scene_detect",
+      "inputs": {
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4",
+        "threshold": 0.3,
+        "output_path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_scenes.json"
+      },
+      "required": false,
+      "success": true,
+      "status": "available",
+      "data": {
+        "scene_count": 3,
+        "scenes": [
+          {
+            "index": 0,
+            "start_seconds": 0.0,
+            "end_seconds": 1.833,
+            "duration_seconds": 1.833
+          },
+          {
+            "index": 1,
+            "start_seconds": 1.833,
+            "end_seconds": 6.583,
+            "duration_seconds": 4.75
+          },
+          {
+            "index": 2,
+            "start_seconds": 6.583,
+            "end_seconds": 10.123,
+            "duration_seconds": 3.539
+          }
+        ],
+        "method": "ffmpeg",
+        "output": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_scenes.json"
+      },
+      "artifacts": [
+        "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_scenes.json"
+      ],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.3,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "visual_qa",
+      "inputs": {
+        "operation": "audio_levels",
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4"
+      },
+      "required": false,
+      "success": true,
+      "status": "available",
+      "data": {
+        "operation": "audio_levels",
+        "input": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4",
+        "levels": [
+          {
+            "timestamp": 1.0,
+            "mean_volume_db": -22.6,
+            "max_volume_db": -7.2
+          },
+          {
+            "timestamp": 5.0613335,
+            "mean_volume_db": -20.1,
+            "max_volume_db": -3.6
+          },
+          {
+            "timestamp": 8.122667,
+            "mean_volume_db": -19.1,
+            "max_volume_db": -3.8
+          }
+        ]
+      },
+      "artifacts": [],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.31,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "audio_energy",
+      "inputs": {
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4",
+        "energy_threshold_lufs": -40
+      },
+      "required": false,
+      "success": true,
+      "status": "available",
+      "data": {
+        "file": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4",
+        "audio_duration_seconds": 10.1,
+        "analysis": {
+          "threshold_lufs": -40,
+          "total_seconds": 11,
+          "active_seconds": 11,
+          "quiet_intro_seconds": 0.0,
+          "peak_loudness_at_seconds": 10.0,
+          "peak_loudness_lufs": -15.2
+        },
+        "recommended_offset_seconds": 0.0,
+        "offset_reason": "First active music at 0.0s (threshold: -40 LUFS)",
+        "needs_loop": false,
+        "loop_info": null,
+        "energy_profile": [
+          {
+            "time_seconds": 0,
+            "loudness_lufs": -33.1,
+            "active": true
+          },
+          {
+            "time_seconds": 1,
+            "loudness_lufs": -22.7,
+            "active": true
+          },
+          {
+            "time_seconds": 2,
+            "loudness_lufs": -20.6,
+            "active": true
+          },
+          {
+            "time_seconds": 3,
+            "loudness_lufs": -20.6,
+            "active": true
+          },
+          {
+            "time_seconds": 4,
+            "loudness_lufs": -19.0,
+            "active": true
+          },
+          {
+            "time_seconds": 5,
+            "loudness_lufs": -15.6,
+            "active": true
+          },
+          {
+            "time_seconds": 6,
+            "loudness_lufs": -24.6,
+            "active": true
+          },
+          {
+            "time_seconds": 7,
+            "loudness_lufs": -18.5,
+            "active": true
+          },
+          {
+            "time_seconds": 8,
+            "loudness_lufs": -16.8,
+            "active": true
+          },
+          {
+            "time_seconds": 9,
+            "loudness_lufs": -19.2,
+            "active": true
+          },
+          {
+            "time_seconds": 10,
+            "loudness_lufs": -15.2,
+            "active": true
+          }
+        ]
+      },
+      "artifacts": [],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.32,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "video_stitch",
+      "inputs": {
+        "operation": "validate",
+        "clips": [
+          "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4"
+        ]
+      },
+      "required": false,
+      "success": true,
+      "status": "available",
+      "data": {
+        "operation": "validate",
+        "clip_count": 1,
+        "compatible": true,
+        "total_duration": 10.12,
+        "reference_clip": {
+          "path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4",
+          "resolution": "1280x720",
+          "fps": 24.0,
+          "video_codec": "h264",
+          "audio_codec": "aac"
+        },
+        "mismatches": [],
+        "clips": [
+          {
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4",
+            "width": 1280,
+            "height": 720,
+            "video_codec": "h264",
+            "pixel_format": "yuv420p",
+            "fps": 24.0,
+            "audio_codec": "aac",
+            "sample_rate": "24000",
+            "audio_channels": 2,
+            "duration": 10.122667,
+            "file_size_bytes": 5843269
+          }
+        ]
+      },
+      "artifacts": [],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.1,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "ffmpeg_problem_frame_cut",
+      "inputs": {
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4",
+        "output_path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.fade.mp4",
+        "cutSpans": [
+          {
+            "start": 0.9700000000000001,
+            "end": 5.1,
+            "reason": "problem_frame"
+          }
+        ],
+        "keepSpans": [
+          {
+            "start": 0.0,
+            "end": 0.9700000000000001
+          },
+          {
+            "start": 5.1,
+            "end": 10.122667
+          }
+        ],
+        "blackCardSeconds": 0.72
+      },
+      "success": true,
+      "durationSeconds": 1.75,
+      "stderrTail": " 34 fps=0.0 q=24.0 size=     256KiB time=00:00:01.33 bitrate=1573.2kbits/s speed=2.57x    \nframe=   71 fps= 69 q=24.0 size=     512KiB time=00:00:02.83 bitrate=1480.5kbits/s speed=2.74x    \nframe=  144 fps= 93 q=-1.0 size=    2304KiB time=N/A bitrate=N/A speed=N/A    \n[mp4 @ 0000028fabf32340] Starting second pass: moving the moov atom to the beginning of the file\n[out#0/mp4 @ 0000028fabf3b480] video:3023KiB audio:90KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.194267%\nframe=  160 fps= 98 q=-1.0 Lsize=    3119KiB time=00:00:06.54 bitrate=3905.5kbits/s speed=4.02x    \n[libx264 @ 0000028fabf58b00] frame I:5     Avg QP:11.29  size: 28884\n[libx264 @ 0000028fabf58b00] frame P:47    Avg QP:18.66  size: 35723\n[libx264 @ 0000028fabf58b00] frame B:108   Avg QP:21.10  size: 11769\n[libx264 @ 0000028fabf58b00] consecutive B-frames:  4.4% 12.5% 13.1% 70.0%\n[libx264 @ 0000028fabf58b00] mb I  I16..4: 46.9% 42.5% 10.6%\n[libx264 @ 0000028fabf58b00] mb P  I16..4:  2.9% 17.7%  3.9%  P16..4: 30.2% 21.4%  9.4%  0.0%  0.0%    skip:14.6%\n[libx264 @ 0000028fabf58b00] mb B  I16..4:  1.4%  4.0%  0.5%  B16..8: 35.5% 11.5%  2.3%  direct: 5.7%  skip:39.1%  L0:40.9% L1:40.8% BI:18.3%\n[libx264 @ 0000028fabf58b00] 8x8 transform intra:64.6% inter:69.6%\n[libx264 @ 0000028fabf58b00] coded y,uvDC,uvAC intra: 55.1% 58.1% 25.7% inter: 23.2% 25.7% 2.2%\n[libx264 @ 0000028fabf58b00] i16 v,h,dc,p: 57% 18%  8% 17%\n[libx264 @ 0000028fabf58b00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 21% 18%  4%  6%  7%  7%  6%  6%\n[libx264 @ 0000028fabf58b00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 20% 11%  5%  9%  8%  8%  6%  5%\n[libx264 @ 0000028fabf58b00] i8c dc,h,v,p: 55% 19% 20%  6%\n[libx264 @ 0000028fabf58b00] Weighted P-Frames: Y:19.1% UV:17.0%\n[libx264 @ 0000028fabf58b00] ref P L0: 72.2% 15.6% 10.5%  1.6%  0.0%\n[libx264 @ 0000028fabf58b00] ref B L0: 94.1%  5.4%  0.6%\n[libx264 @ 0000028fabf58b00] ref B L1: 99.0%  1.0%\n[libx264 @ 0000028fabf58b00] kb/s:3713.30\n[aac @ 0000028fac1583c0] Qavg: 65533.594\n"
+    },
+    {
+      "tool": "color_grade",
+      "inputs": {
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.fade.mp4",
+        "output_path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.mp4",
+        "profile": "neutral",
+        "intensity": 0.35,
+        "crf": 20
+      },
+      "required": false,
+      "success": true,
+      "status": "available",
+      "data": {
+        "input": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.fade.mp4",
+        "output": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.mp4",
+        "profile": "neutral",
+        "lut": null,
+        "intensity": 0.35,
+        "filter": "split[original][tograde];[tograde]eq=contrast=1.02:saturation=1.02:brightness=0.01[graded];[original][graded]blend=all_mode=normal:all_opacity=0.35"
+      },
+      "artifacts": [
+        "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.mp4"
+      ],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 1.73,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "visual_qa",
+      "inputs": {
+        "operation": "probe",
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.mp4"
+      },
+      "required": true,
+      "success": true,
+      "status": "available",
+      "data": {
+        "operation": "probe",
+        "input": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.mp4",
+        "duration": 6.773,
+        "file_size_mb": 2.6,
+        "has_audio": true,
+        "width": 1280,
+        "height": 720,
+        "pixel_format": "yuv420p",
+        "video_codec": "h264",
+        "frame_rate": "24/1",
+        "audio_codec": "aac",
+        "sample_rate": "24000",
+        "channels": 2,
+        "validation_issues": [],
+        "validation_passed": true
+      },
+      "artifacts": [],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.11,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "visual_qa",
+      "inputs": {
+        "operation": "review",
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.mp4",
+        "output_dir": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review"
+      },
+      "required": false,
+      "success": true,
+      "status": "available",
+      "data": {
+        "operation": "review",
+        "input": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.mp4",
+        "frame_count": 5,
+        "frames": [
+          {
+            "timestamp": 1.0,
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review\\frame_1_0s.jpg"
+          },
+          {
+            "timestamp": 1.69325,
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review\\frame_1_7s.jpg"
+          },
+          {
+            "timestamp": 3.3865,
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review\\frame_3_4s.jpg"
+          },
+          {
+            "timestamp": 5.07975,
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review\\frame_5_1s.jpg"
+          },
+          {
+            "timestamp": 5.773,
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review\\frame_5_8s.jpg"
+          }
+        ]
+      },
+      "artifacts": [
+        "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review\\frame_1_0s.jpg",
+        "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review\\frame_1_7s.jpg",
+        "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review\\frame_3_4s.jpg",
+        "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review\\frame_5_1s.jpg",
+        "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review\\frame_5_8s.jpg"
+      ],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.7,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "visual_qa",
+      "inputs": {
+        "operation": "audio_levels",
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.mp4"
+      },
+      "required": false,
+      "success": true,
+      "status": "available",
+      "data": {
+        "operation": "audio_levels",
+        "input": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.mp4",
+        "levels": [
+          {
+            "timestamp": 1.0,
+            "mean_volume_db": -23.3,
+            "max_volume_db": -3.9
+          },
+          {
+            "timestamp": 3.3865,
+            "mean_volume_db": -19.5,
+            "max_volume_db": -3.8
+          },
+          {
+            "timestamp": 4.773,
+            "mean_volume_db": -19.0,
+            "max_volume_db": -3.8
+          }
+        ]
+      },
+      "artifacts": [],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.27,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "scene_detect",
+      "inputs": {
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.mp4",
+        "threshold": 0.35
+      },
+      "required": false,
+      "success": true,
+      "status": "available",
+      "data": {
+        "scene_count": 2,
+        "scenes": [
+          {
+            "index": 0,
+            "start_seconds": 0.0,
+            "end_seconds": 3.208,
+            "duration_seconds": 3.208
+          },
+          {
+            "index": 1,
+            "start_seconds": 3.208,
+            "end_seconds": 6.773,
+            "duration_seconds": 3.565
+          }
+        ],
+        "method": "ffmpeg",
+        "output": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.scenes.json"
+      },
+      "artifacts": [
+        "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.scenes.json"
+      ],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.25,
+      "seed": null,
+      "model": null
+    }
+  ],
+  "artifacts": {
+    "reviewFrames": [
+      "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review\\frame_1_0s.jpg",
+      "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review\\frame_2_5s.jpg",
+      "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review\\frame_5_1s.jpg",
+      "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review\\frame_7_6s.jpg",
+      "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_review\\frame_9_1s.jpg"
+    ],
+    "sampleFrames": [
+      "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_frames"
+    ],
+    "qaReviewFrames": [
+      "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review\\frame_1_0s.jpg",
+      "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review\\frame_1_7s.jpg",
+      "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review\\frame_3_4s.jpg",
+      "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review\\frame_5_1s.jpg",
+      "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\executor_work\\item_13_qa_review\\frame_5_8s.jpg"
+    ],
+    "editDecision": {
+      "method": "problem_frame_cut",
+      "cutSpans": [
+        {
+          "start": 0.9700000000000001,
+          "end": 5.1,
+          "reason": "problem_frame"
+        }
+      ],
+      "keepSpans": [
+        {
+          "start": 0.0,
+          "end": 0.9700000000000001
+        },
+        {
+          "start": 5.1,
+          "end": 10.122667
+        }
+      ],
+      "blackCardSeconds": 0.72
+    }
+  },
+  "qa": {
+    "probe": {
+      "operation": "probe",
+      "input": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.mp4",
+      "duration": 6.773,
+      "file_size_mb": 2.6,
+      "has_audio": true,
+      "width": 1280,
+      "height": 720,
+      "pixel_format": "yuv420p",
+      "video_codec": "h264",
+      "frame_rate": "24/1",
+      "audio_codec": "aac",
+      "sample_rate": "24000",
+      "channels": 2,
+      "validation_issues": [],
+      "validation_passed": true
+    },
+    "audioLevels": {
+      "operation": "audio_levels",
+      "input": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.mp4",
+      "levels": [
+        {
+          "timestamp": 1.0,
+          "mean_volume_db": -23.3,
+          "max_volume_db": -3.9
+        },
+        {
+          "timestamp": 3.3865,
+          "mean_volume_db": -19.5,
+          "max_volume_db": -3.8
+        },
+        {
+          "timestamp": 4.773,
+          "mean_volume_db": -19.0,
+          "max_volume_db": -3.8
+        }
+      ]
+    },
+    "sceneDetect": {
+      "scene_count": 2,
+      "scenes": [
+        {
+          "index": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 3.208,
+          "duration_seconds": 3.208
+        },
+        {
+          "index": 1,
+          "start_seconds": 3.208,
+          "end_seconds": 6.773,
+          "duration_seconds": 3.565
+        }
+      ],
+      "method": "ffmpeg",
+      "output": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.scenes.json"
+    },
+    "editDecision": {
+      "method": "problem_frame_cut",
+      "cutSpans": [
+        {
+          "start": 0.9700000000000001,
+          "end": 5.1,
+          "reason": "problem_frame"
+        }
+      ],
+      "keepSpans": [
+        {
+          "start": 0.0,
+          "end": 0.9700000000000001
+        },
+        {
+          "start": 5.1,
+          "end": 10.122667
+        }
+      ],
+      "stillNeedsRegeneration": true,
+      "reason": "Problem-frame editing can hide inconsistent frames, but identity/accessory drift should still be regenerated."
+    }
+  },
+  "outputVideoAbsPath": "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\obvious_fix_item13\\item13_glasses_cut_repair.mp4",
+  "error": null
+}

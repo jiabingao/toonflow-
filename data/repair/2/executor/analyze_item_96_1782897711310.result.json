@@ -1,0 +1,513 @@
+{
+  "success": true,
+  "status": "analyzed_real",
+  "toolPreflight": {
+    "ffmpeg": "C:\\Users\\16436\\AppData\\Local\\Programs\\ffmpeg\\bin\\ffmpeg.EXE",
+    "ffprobe": "C:\\Users\\16436\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1.1-full_build\\bin\\ffprobe.EXE",
+    "tools": {
+      "frame_sampler": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "analysis",
+        "runtime": "local",
+        "installInstructions": "Install FFmpeg: https://ffmpeg.org/download.html"
+      },
+      "scene_detect": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "analysis",
+        "runtime": "local",
+        "installInstructions": "FFmpeg is required. For better detection install PySceneDetect:\npip install scenedetect[opencv]"
+      },
+      "visual_qa": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "analysis",
+        "runtime": "local",
+        "installInstructions": "Install FFmpeg: https://ffmpeg.org/download.html"
+      },
+      "audio_energy": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "analysis",
+        "runtime": "local",
+        "installInstructions": "Install ffmpeg:\n  Windows: winget install ffmpeg\n  macOS: brew install ffmpeg\n  Linux: sudo apt install ffmpeg"
+      },
+      "video_stitch": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "video_post",
+        "runtime": "local",
+        "installInstructions": "Install FFmpeg: https://ffmpeg.org/download.html\nWindows: winget install FFmpeg\nmacOS: brew install ffmpeg\nLinux: sudo apt install ffmpeg"
+      },
+      "video_trimmer": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "video_post",
+        "runtime": "local",
+        "installInstructions": "Install FFmpeg: https://ffmpeg.org/download.html\nWindows: winget install FFmpeg\nmacOS: brew install ffmpeg\nLinux: sudo apt install ffmpeg"
+      },
+      "audio_mixer": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "audio_processing",
+        "runtime": "local",
+        "installInstructions": "FFmpeg is required. pydub is optional for advanced mixing:\npip install pydub"
+      },
+      "lip_sync": {
+        "status": "unavailable",
+        "provider": "wav2lip",
+        "capability": "avatar",
+        "runtime": "local_gpu",
+        "installInstructions": "Option 1: pip install wav2lip (if available)\nOption 2: Clone https://github.com/Rudrabha/Wav2Lip and set WAV2LIP_PATH env var\nRequires: PyTorch with CUDA, ffmpeg"
+      },
+      "transcriber": {
+        "status": "unavailable",
+        "provider": "whisperx",
+        "capability": "analysis",
+        "runtime": "local",
+        "installInstructions": "pip install faster-whisper  # CPU mode\npip install faster-whisper[gpu]  # GPU mode (requires CUDA)\npip install whisperx  # For diarization support"
+      },
+      "color_grade": {
+        "status": "available",
+        "provider": "ffmpeg",
+        "capability": "enhancement",
+        "runtime": "local",
+        "installInstructions": "Install FFmpeg: https://ffmpeg.org/download.html"
+      }
+    }
+  },
+  "toolRuns": [
+    {
+      "tool": "visual_qa",
+      "inputs": {
+        "operation": "probe",
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5d042abb-3f99-4a12-b25d-b6aee987050e.mp4"
+      },
+      "required": true,
+      "success": true,
+      "status": "available",
+      "data": {
+        "operation": "probe",
+        "input": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5d042abb-3f99-4a12-b25d-b6aee987050e.mp4",
+        "duration": 10.122667,
+        "file_size_mb": 5.4,
+        "has_audio": true,
+        "width": 1280,
+        "height": 720,
+        "pixel_format": "yuv420p",
+        "video_codec": "h264",
+        "frame_rate": "24/1",
+        "audio_codec": "aac",
+        "sample_rate": "24000",
+        "channels": 2,
+        "validation_issues": [],
+        "validation_passed": true
+      },
+      "artifacts": [],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.12,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "visual_qa",
+      "inputs": {
+        "operation": "review",
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5d042abb-3f99-4a12-b25d-b6aee987050e.mp4",
+        "output_dir": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review"
+      },
+      "required": false,
+      "success": true,
+      "status": "available",
+      "data": {
+        "operation": "review",
+        "input": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5d042abb-3f99-4a12-b25d-b6aee987050e.mp4",
+        "frame_count": 5,
+        "frames": [
+          {
+            "timestamp": 1.0,
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review\\frame_1_0s.jpg"
+          },
+          {
+            "timestamp": 2.53066675,
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review\\frame_2_5s.jpg"
+          },
+          {
+            "timestamp": 5.0613335,
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review\\frame_5_1s.jpg"
+          },
+          {
+            "timestamp": 7.59200025,
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review\\frame_7_6s.jpg"
+          },
+          {
+            "timestamp": 9.122667,
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review\\frame_9_1s.jpg"
+          }
+        ]
+      },
+      "artifacts": [
+        "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review\\frame_1_0s.jpg",
+        "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review\\frame_2_5s.jpg",
+        "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review\\frame_5_1s.jpg",
+        "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review\\frame_7_6s.jpg",
+        "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review\\frame_9_1s.jpg"
+      ],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.77,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "frame_sampler",
+      "inputs": {
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5d042abb-3f99-4a12-b25d-b6aee987050e.mp4",
+        "strategy": "count",
+        "count": 5,
+        "output_dir": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_frames"
+      },
+      "required": false,
+      "success": true,
+      "status": "available",
+      "data": {
+        "strategy": "count",
+        "frame_count": 5,
+        "frames": [
+          {
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_frames\\frame_0001.jpg",
+            "timestamp_seconds": 0.0,
+            "index": 0
+          },
+          {
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_frames\\frame_0002.jpg",
+            "timestamp_seconds": 2.025,
+            "index": 1
+          },
+          {
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_frames\\frame_0003.jpg",
+            "timestamp_seconds": 4.049,
+            "index": 2
+          },
+          {
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_frames\\frame_0004.jpg",
+            "timestamp_seconds": 6.074,
+            "index": 3
+          },
+          {
+            "path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_frames\\frame_0005.jpg",
+            "timestamp_seconds": 8.098,
+            "index": 4
+          }
+        ],
+        "output_dir": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_frames"
+      },
+      "artifacts": [
+        "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_frames"
+      ],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.33,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "scene_detect",
+      "inputs": {
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5d042abb-3f99-4a12-b25d-b6aee987050e.mp4",
+        "threshold": 0.3,
+        "output_path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_scenes.json"
+      },
+      "required": false,
+      "success": true,
+      "status": "available",
+      "data": {
+        "scene_count": 1,
+        "scenes": [
+          {
+            "index": 0,
+            "start_seconds": 0.0,
+            "end_seconds": 10.123,
+            "duration_seconds": 10.123
+          }
+        ],
+        "method": "ffmpeg",
+        "output": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_scenes.json"
+      },
+      "artifacts": [
+        "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_scenes.json"
+      ],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.33,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "visual_qa",
+      "inputs": {
+        "operation": "audio_levels",
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5d042abb-3f99-4a12-b25d-b6aee987050e.mp4"
+      },
+      "required": false,
+      "success": true,
+      "status": "available",
+      "data": {
+        "operation": "audio_levels",
+        "input": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5d042abb-3f99-4a12-b25d-b6aee987050e.mp4",
+        "levels": [
+          {
+            "timestamp": 1.0,
+            "mean_volume_db": -30.6,
+            "max_volume_db": -3.5
+          },
+          {
+            "timestamp": 5.0613335,
+            "mean_volume_db": -20.8,
+            "max_volume_db": -4.4
+          },
+          {
+            "timestamp": 8.122667,
+            "mean_volume_db": -19.3,
+            "max_volume_db": -3.8
+          }
+        ]
+      },
+      "artifacts": [],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.31,
+      "seed": null,
+      "model": null
+    },
+    {
+      "tool": "audio_energy",
+      "inputs": {
+        "input_path": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5d042abb-3f99-4a12-b25d-b6aee987050e.mp4",
+        "energy_threshold_lufs": -40
+      },
+      "required": false,
+      "success": true,
+      "status": "available",
+      "data": {
+        "file": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5d042abb-3f99-4a12-b25d-b6aee987050e.mp4",
+        "audio_duration_seconds": 10.1,
+        "analysis": {
+          "threshold_lufs": -40,
+          "total_seconds": 11,
+          "active_seconds": 11,
+          "quiet_intro_seconds": 0.0,
+          "peak_loudness_at_seconds": 8.0,
+          "peak_loudness_lufs": -15.5
+        },
+        "recommended_offset_seconds": 0.0,
+        "offset_reason": "First active music at 0.0s (threshold: -40 LUFS)",
+        "needs_loop": false,
+        "loop_info": null,
+        "energy_profile": [
+          {
+            "time_seconds": 0,
+            "loudness_lufs": -32.4,
+            "active": true
+          },
+          {
+            "time_seconds": 1,
+            "loudness_lufs": -32.2,
+            "active": true
+          },
+          {
+            "time_seconds": 2,
+            "loudness_lufs": -30.6,
+            "active": true
+          },
+          {
+            "time_seconds": 3,
+            "loudness_lufs": -25.2,
+            "active": true
+          },
+          {
+            "time_seconds": 4,
+            "loudness_lufs": -33.5,
+            "active": true
+          },
+          {
+            "time_seconds": 5,
+            "loudness_lufs": -18.6,
+            "active": true
+          },
+          {
+            "time_seconds": 6,
+            "loudness_lufs": -32.9,
+            "active": true
+          },
+          {
+            "time_seconds": 7,
+            "loudness_lufs": -25.7,
+            "active": true
+          },
+          {
+            "time_seconds": 8,
+            "loudness_lufs": -15.5,
+            "active": true
+          },
+          {
+            "time_seconds": 9,
+            "loudness_lufs": -18.9,
+            "active": true
+          },
+          {
+            "time_seconds": 10,
+            "loudness_lufs": -17.2,
+            "active": true
+          }
+        ]
+      },
+      "artifacts": [],
+      "error": null,
+      "costUsd": 0.0,
+      "durationSeconds": 0.3,
+      "seed": null,
+      "model": null
+    }
+  ],
+  "artifacts": {
+    "reviewFrames": [
+      "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review\\frame_1_0s.jpg",
+      "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review\\frame_2_5s.jpg",
+      "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review\\frame_5_1s.jpg",
+      "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review\\frame_7_6s.jpg",
+      "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_review\\frame_9_1s.jpg"
+    ],
+    "sampleFrames": [
+      "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_frames"
+    ]
+  },
+  "qa": {
+    "probe": {
+      "operation": "probe",
+      "input": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5d042abb-3f99-4a12-b25d-b6aee987050e.mp4",
+      "duration": 10.122667,
+      "file_size_mb": 5.4,
+      "has_audio": true,
+      "width": 1280,
+      "height": 720,
+      "pixel_format": "yuv420p",
+      "video_codec": "h264",
+      "frame_rate": "24/1",
+      "audio_codec": "aac",
+      "sample_rate": "24000",
+      "channels": 2,
+      "validation_issues": [],
+      "validation_passed": true
+    },
+    "sceneDetect": {
+      "scene_count": 1,
+      "scenes": [
+        {
+          "index": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 10.123,
+          "duration_seconds": 10.123
+        }
+      ],
+      "method": "ffmpeg",
+      "output": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_96\\item_96_scenes.json"
+    },
+    "audioLevels": {
+      "operation": "audio_levels",
+      "input": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5d042abb-3f99-4a12-b25d-b6aee987050e.mp4",
+      "levels": [
+        {
+          "timestamp": 1.0,
+          "mean_volume_db": -30.6,
+          "max_volume_db": -3.5
+        },
+        {
+          "timestamp": 5.0613335,
+          "mean_volume_db": -20.8,
+          "max_volume_db": -4.4
+        },
+        {
+          "timestamp": 8.122667,
+          "mean_volume_db": -19.3,
+          "max_volume_db": -3.8
+        }
+      ]
+    },
+    "audioEnergy": {
+      "file": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5d042abb-3f99-4a12-b25d-b6aee987050e.mp4",
+      "audio_duration_seconds": 10.1,
+      "analysis": {
+        "threshold_lufs": -40,
+        "total_seconds": 11,
+        "active_seconds": 11,
+        "quiet_intro_seconds": 0.0,
+        "peak_loudness_at_seconds": 8.0,
+        "peak_loudness_lufs": -15.5
+      },
+      "recommended_offset_seconds": 0.0,
+      "offset_reason": "First active music at 0.0s (threshold: -40 LUFS)",
+      "needs_loop": false,
+      "loop_info": null,
+      "energy_profile": [
+        {
+          "time_seconds": 0,
+          "loudness_lufs": -32.4,
+          "active": true
+        },
+        {
+          "time_seconds": 1,
+          "loudness_lufs": -32.2,
+          "active": true
+        },
+        {
+          "time_seconds": 2,
+          "loudness_lufs": -30.6,
+          "active": true
+        },
+        {
+          "time_seconds": 3,
+          "loudness_lufs": -25.2,
+          "active": true
+        },
+        {
+          "time_seconds": 4,
+          "loudness_lufs": -33.5,
+          "active": true
+        },
+        {
+          "time_seconds": 5,
+          "loudness_lufs": -18.6,
+          "active": true
+        },
+        {
+          "time_seconds": 6,
+          "loudness_lufs": -32.9,
+          "active": true
+        },
+        {
+          "time_seconds": 7,
+          "loudness_lufs": -25.7,
+          "active": true
+        },
+        {
+          "time_seconds": 8,
+          "loudness_lufs": -15.5,
+          "active": true
+        },
+        {
+          "time_seconds": 9,
+          "loudness_lufs": -18.9,
+          "active": true
+        },
+        {
+          "time_seconds": 10,
+          "loudness_lufs": -17.2,
+          "active": true
+        }
+      ]
+    }
+  }
+}

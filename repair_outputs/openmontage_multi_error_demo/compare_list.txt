@@ -1,0 +1,4 @@
+file 'C:/Users/16436/Documents/Codex/2026-07-01/calesthio-openmontage-https-github-com-calesthio/outputs/openmontage_multi_error_demo/item_12/compare_item_12.mp4'
+file 'C:/Users/16436/Documents/Codex/2026-07-01/calesthio-openmontage-https-github-com-calesthio/outputs/openmontage_multi_error_demo/item_13/compare_item_13.mp4'
+file 'C:/Users/16436/Documents/Codex/2026-07-01/calesthio-openmontage-https-github-com-calesthio/outputs/openmontage_multi_error_demo/item_14/compare_item_14.mp4'
+file 'C:/Users/16436/Documents/Codex/2026-07-01/calesthio-openmontage-https-github-com-calesthio/outputs/openmontage_multi_error_demo/item_15/compare_item_15.mp4'

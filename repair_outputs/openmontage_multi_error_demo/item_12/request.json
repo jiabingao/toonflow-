@@ -1,0 +1,27 @@
+﻿{
+    "runId":  1,
+    "itemId":  12,
+    "issueType":  "wardrobe_drift,transition_audio,continuity_or_prop",
+    "itemAction":  "edit",
+    "projectId":  1782784147643,
+    "outputAbsPath":  "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\openmontage_multi_error_demo\\item_12\\repaired_item_12_video_8.mp4",
+    "proposalJson":  {
+                         "editDecision":  {
+                                              "operations":  [
+                                                                 "scene_detect",
+                                                                 "fade",
+                                                                 "audio_loudness_normalize",
+                                                                 "color_grade"
+                                                             ],
+                                              "note":  "local edit for transition/audio only; severe visual/story errors remain regenerate"
+                                          }
+                     },
+    "trackContext":  {
+                         "trackId":  1782810047479
+                     },
+    "storyboardContext":  {
+
+                          },
+    "sourceVideoAbsPath":  "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\6f603617-a36b-45e5-a561-d9455858bb64.mp4",
+    "workDir":  "C:\\Users\\16436\\Documents\\Codex\\2026-07-01\\calesthio-openmontage-https-github-com-calesthio\\outputs\\openmontage_multi_error_demo\\item_12\\work"
+}

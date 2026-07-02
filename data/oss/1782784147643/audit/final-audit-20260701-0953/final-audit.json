@@ -1,0 +1,2613 @@
+{
+  "runId": "final-audit-20260701-0953",
+  "projectId": 1782784147643,
+  "outputPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\export\\lianzong_full_EP01-EP10_audited_final-audit-20260701-0953.mp4",
+  "auditDir": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\audit\\final-audit-20260701-0953",
+  "shotCount": 134,
+  "finalProbe": {
+    "duration": 1824.316406,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.819333012151382,
+    "hasAudio": true,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "blockerCount": 0,
+  "warningCount": 5,
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "crowded_role_binding",
+      "message": "Many role references may cause standing-position conflict",
+      "shot": 97,
+      "episode": 7,
+      "details": {
+        "roleNames": [
+          "姜丹",
+          "剪辑师",
+          "顾怀安",
+          "商卓妍",
+          "裴婧淑"
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "crowded_role_binding",
+      "message": "Many role references may cause standing-position conflict",
+      "shot": 98,
+      "episode": 7,
+      "details": {
+        "roleNames": [
+          "姜丹",
+          "剪辑师",
+          "顾怀安",
+          "商卓妍",
+          "裴婧淑"
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "crowded_role_binding",
+      "message": "Many role references may cause standing-position conflict",
+      "shot": 99,
+      "episode": 7,
+      "details": {
+        "roleNames": [
+          "姜丹",
+          "剪辑师",
+          "顾怀安",
+          "商卓妍",
+          "裴婧淑"
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "wardrobe_or_lighting_jump_risk",
+      "message": "Same role and scene have a large seam color jump; review clothing/lighting continuity",
+      "shot": 33,
+      "nextShot": 34,
+      "episode": 3,
+      "details": {
+        "roleOverlap": [
+          "顾怀安",
+          "裴婧淑"
+        ],
+        "sceneOverlap": [
+          "二楼嘉宾房"
+        ],
+        "centerColor": 111,
+        "hist": 0.09065755208333333
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "wardrobe_or_lighting_jump_risk",
+      "message": "Same role and scene have a large seam color jump; review clothing/lighting continuity",
+      "shot": 70,
+      "nextShot": 71,
+      "episode": 5,
+      "details": {
+        "roleOverlap": [
+          "顾怀安",
+          "商卓妍",
+          "裴婧淑"
+        ],
+        "sceneOverlap": [
+          "水晶小屋小院"
+        ],
+        "centerColor": 157,
+        "hist": 0.11104329427083333
+      }
+    }
+  ],
+  "shots": [
+    {
+      "globalIndex": 1,
+      "episode": 1,
+      "episodeIndex": 1,
+      "storyboardId": 1,
+      "trackId": 1782810047479,
+      "videoId": 8,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\6f603617-a36b-45e5-a561-d9455858bb64.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋红毯入口"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 2,
+      "episode": 1,
+      "episodeIndex": 2,
+      "storyboardId": 2,
+      "trackId": 1782810071207,
+      "videoId": 9,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99aa0a48-723b-4d31-b038-f1f765f54ad8.mp4",
+      "duration": 10.041667,
+      "roleNames": [
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋红毯入口"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 3,
+      "episode": 1,
+      "episodeIndex": 3,
+      "storyboardId": 3,
+      "trackId": 1782810093565,
+      "videoId": 10,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\69680222-4d68-4754-815b-60f16ad772ee.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋红毯入口"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 4,
+      "episode": 1,
+      "episodeIndex": 4,
+      "storyboardId": 4,
+      "trackId": 1782810110273,
+      "videoId": 11,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\43ec1d7d-af34-4cd1-a388-ebea07b75834.mp4",
+      "duration": 11.041667,
+      "roleNames": [
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 5,
+      "episode": 1,
+      "episodeIndex": 5,
+      "storyboardId": 5,
+      "trackId": 1782810133291,
+      "videoId": 12,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\1b10539b-1de5-4555-a66b-a35db8ae4525.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 6,
+      "episode": 1,
+      "episodeIndex": 6,
+      "storyboardId": 6,
+      "trackId": 1782810158699,
+      "videoId": 13,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\d8c2afc2-729d-4afe-910f-1197dd904be3.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 7,
+      "episode": 1,
+      "episodeIndex": 7,
+      "storyboardId": 7,
+      "trackId": 1782810177350,
+      "videoId": 14,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\2f7249a5-52f7-427a-aa78-6b20b5125b46.mp4",
+      "duration": 9.041667,
+      "roleNames": [
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 8,
+      "episode": 1,
+      "episodeIndex": 8,
+      "storyboardId": 8,
+      "trackId": 1782823999059,
+      "videoId": 15,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\46a433b1-85af-42a3-b1fb-9ae8deb47d49.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "姜丹",
+        "副导演",
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 9,
+      "episode": 1,
+      "episodeIndex": 9,
+      "storyboardId": 9,
+      "trackId": 1782823999060,
+      "videoId": 16,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\4ba89bff-370b-4663-bb80-ad8603cdb2c5.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "姜丹",
+        "副导演",
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 10,
+      "episode": 1,
+      "episodeIndex": 10,
+      "storyboardId": 10,
+      "trackId": 1782823999061,
+      "videoId": 17,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\9bb747d7-84a0-47cf-97c3-e80eca53127c.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "姜丹",
+        "副导演",
+        "剪辑师",
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 11,
+      "episode": 1,
+      "episodeIndex": 11,
+      "storyboardId": 11,
+      "trackId": 1782823999062,
+      "videoId": 18,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\6cf057ca-40c8-4db9-b9e4-bea20332fd9f.mp4",
+      "duration": 10.041667,
+      "roleNames": [
+        "姜丹",
+        "副导演",
+        "剪辑师",
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 12,
+      "episode": 2,
+      "episodeIndex": 1,
+      "storyboardId": 12,
+      "trackId": 1782829114822,
+      "videoId": 19,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5596f22a-35e1-4ad9-9e7c-ba7fcc14c7d6.mp4",
+      "duration": 11.041667,
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 13,
+      "episode": 2,
+      "episodeIndex": 2,
+      "storyboardId": 13,
+      "trackId": 1782829114823,
+      "videoId": 20,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\7568f0c8-b125-4856-8ff6-1140f79d1641.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 14,
+      "episode": 2,
+      "episodeIndex": 3,
+      "storyboardId": 14,
+      "trackId": 1782829114824,
+      "videoId": 21,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\a84f27d6-b859-4532-bfb0-701ed4667d91.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 15,
+      "episode": 2,
+      "episodeIndex": 4,
+      "storyboardId": 15,
+      "trackId": 1782829114825,
+      "videoId": 22,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\d0349190-c21e-4c25-bbdd-0601dbc6fa48.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 16,
+      "episode": 2,
+      "episodeIndex": 5,
+      "storyboardId": 16,
+      "trackId": 1782829114826,
+      "videoId": 23,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\9d56339d-5a22-4f73-8847-7f766e510359.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 17,
+      "episode": 2,
+      "episodeIndex": 6,
+      "storyboardId": 17,
+      "trackId": 1782829114827,
+      "videoId": 24,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\fa177af5-6165-44e9-90b8-0b6cd72012f2.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 18,
+      "episode": 2,
+      "episodeIndex": 7,
+      "storyboardId": 18,
+      "trackId": 1782829114828,
+      "videoId": 25,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\7718f05c-fe8a-4a87-af45-c9b989a15954.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 19,
+      "episode": 2,
+      "episodeIndex": 8,
+      "storyboardId": 19,
+      "trackId": 1782829114829,
+      "videoId": 26,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\ffc8a9fa-b670-471a-9635-7ee2eb3085d0.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 20,
+      "episode": 2,
+      "episodeIndex": 9,
+      "storyboardId": 20,
+      "trackId": 1782829114830,
+      "videoId": 27,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\0c17068a-55b8-49bd-9f05-d33c24001109.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 21,
+      "episode": 2,
+      "episodeIndex": 10,
+      "storyboardId": 21,
+      "trackId": 1782829114831,
+      "videoId": 28,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\0065aa0c-18fb-4aba-9b88-0d36b49fdd21.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 22,
+      "episode": 2,
+      "episodeIndex": 11,
+      "storyboardId": 22,
+      "trackId": 1782829114832,
+      "videoId": 29,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\81cd4abe-b322-4a63-a690-872d2060fb1a.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "裴婧淑",
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋院门"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 23,
+      "episode": 2,
+      "episodeIndex": 12,
+      "storyboardId": 23,
+      "trackId": 1782829114833,
+      "videoId": 30,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\811d1f17-8a7c-49ad-983d-b074770b9f50.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院",
+        "水晶小屋院门"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 24,
+      "episode": 2,
+      "episodeIndex": 13,
+      "storyboardId": 24,
+      "trackId": 1782829114834,
+      "videoId": 31,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\b013eaa1-668c-4e72-b993-a6ddd7f77c9e.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "裴婧淑",
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋院门",
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 25,
+      "episode": 2,
+      "episodeIndex": 14,
+      "storyboardId": 25,
+      "trackId": 1782829114835,
+      "videoId": 32,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\541b43d6-578d-4c86-b1d9-3835a23ffbaf.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 26,
+      "episode": 2,
+      "episodeIndex": 15,
+      "storyboardId": 26,
+      "trackId": 1782829114836,
+      "videoId": 33,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\8a7d44fd-4a2a-4c88-8672-f82b75d15885.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院",
+        "水晶小屋院门"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 27,
+      "episode": 2,
+      "episodeIndex": 16,
+      "storyboardId": 27,
+      "trackId": 1782829114837,
+      "videoId": 34,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\a31892d1-ac42-4b1b-9764-b37f5b9fdc93.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "裴婧淑",
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋院门",
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 28,
+      "episode": 2,
+      "episodeIndex": 17,
+      "storyboardId": 28,
+      "trackId": 1782829114838,
+      "videoId": 35,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\0c1ba791-0a88-4d34-a67a-625605f2255d.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院",
+        "水晶小屋院门"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 29,
+      "episode": 3,
+      "episodeIndex": 1,
+      "storyboardId": 29,
+      "trackId": 1782837465271,
+      "videoId": 36,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\24c4997c-81d1-449b-81fd-fd0293a9b725.mp4",
+      "duration": 10.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋院门"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 30,
+      "episode": 3,
+      "episodeIndex": 2,
+      "storyboardId": 30,
+      "trackId": 1782837465272,
+      "videoId": 37,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\7d540fb9-133e-4a11-9526-181f55fe09cf.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋院门"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 31,
+      "episode": 3,
+      "episodeIndex": 3,
+      "storyboardId": 31,
+      "trackId": 1782837465273,
+      "videoId": 38,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\c5ef0cf0-157e-4c0f-b451-d2ad4fc16f48.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋院门"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 32,
+      "episode": 3,
+      "episodeIndex": 4,
+      "storyboardId": 32,
+      "trackId": 1782837465274,
+      "videoId": 39,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\7c31c485-e985-419f-8f6e-9f9a2ae544e4.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "二楼嘉宾房"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 33,
+      "episode": 3,
+      "episodeIndex": 5,
+      "storyboardId": 33,
+      "trackId": 1782837465275,
+      "videoId": 40,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\fe9db7f6-9f8f-4c8c-8514-bb8ef9b7b306.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "二楼嘉宾房"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 34,
+      "episode": 3,
+      "episodeIndex": 6,
+      "storyboardId": 34,
+      "trackId": 1782837465276,
+      "videoId": 41,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\8e1d862f-1d52-47aa-955c-27f0450a964f.mp4",
+      "duration": 11.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "二楼嘉宾房"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 35,
+      "episode": 3,
+      "episodeIndex": 7,
+      "storyboardId": 35,
+      "trackId": 1782837465277,
+      "videoId": 42,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\8fd58f66-ba72-40d4-8e63-360261fe4b4d.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 36,
+      "episode": 3,
+      "episodeIndex": 8,
+      "storyboardId": 36,
+      "trackId": 1782837465278,
+      "videoId": 43,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\07eae139-bc8d-47e1-b726-5f76d6624ef6.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "姜丹",
+        "顾怀安",
+        "副导演"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 37,
+      "episode": 3,
+      "episodeIndex": 9,
+      "storyboardId": 37,
+      "trackId": 1782837465279,
+      "videoId": 44,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\e3849db7-c2ec-488b-aa0a-8142a8cf26ac.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 38,
+      "episode": 3,
+      "episodeIndex": 10,
+      "storyboardId": 38,
+      "trackId": 1782837465280,
+      "videoId": 45,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\722bfef5-f08d-457c-8adb-f85aeea4bcd1.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 39,
+      "episode": 3,
+      "episodeIndex": 11,
+      "storyboardId": 39,
+      "trackId": 1782837465281,
+      "videoId": 46,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\b372a319-8824-4c3a-9a45-2b31c9cd4185.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 40,
+      "episode": 3,
+      "episodeIndex": 12,
+      "storyboardId": 40,
+      "trackId": 1782837465282,
+      "videoId": 47,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\e8a0b667-ce2d-4ac7-94ae-cab460010e82.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 41,
+      "episode": 3,
+      "episodeIndex": 13,
+      "storyboardId": 41,
+      "trackId": 1782837465283,
+      "videoId": 48,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\3421f723-75c6-47a4-90db-18509e5dc594.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 42,
+      "episode": 3,
+      "episodeIndex": 14,
+      "storyboardId": 42,
+      "trackId": 1782837465284,
+      "videoId": 49,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\203cd24f-55c7-4919-9c79-51aa54578111.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 43,
+      "episode": 3,
+      "episodeIndex": 15,
+      "storyboardId": 43,
+      "trackId": 1782837465285,
+      "videoId": 50,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\17b94f72-6be7-4666-b31c-600bb64ca0df.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 44,
+      "episode": 3,
+      "episodeIndex": 16,
+      "storyboardId": 44,
+      "trackId": 1782837465286,
+      "videoId": 51,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\1031bfe4-34ca-4807-a069-e118c8b70720.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "姜丹",
+        "顾怀安",
+        "裴婧淑",
+        "副导演"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 45,
+      "episode": 3,
+      "episodeIndex": 17,
+      "storyboardId": 45,
+      "trackId": 1782837465287,
+      "videoId": 52,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\c31dba2e-6c74-4fb1-a3c4-3aaa358c0aa7.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 46,
+      "episode": 3,
+      "episodeIndex": 18,
+      "storyboardId": 46,
+      "trackId": 1782837465288,
+      "videoId": 53,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\96a4ecce-961b-4ca9-894b-2cba2ff9e3c8.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "姜丹"
+      ],
+      "sceneNames": [
+        "节目组监控间",
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 47,
+      "episode": 4,
+      "episodeIndex": 1,
+      "storyboardId": 47,
+      "trackId": 1782842519484,
+      "videoId": 54,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\9f98bf49-cac6-46dd-993b-2c2cfeb15019.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "sceneNames": [
+        "水晶小屋院门",
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 48,
+      "episode": 4,
+      "episodeIndex": 2,
+      "storyboardId": 48,
+      "trackId": 1782842519485,
+      "videoId": 55,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\94f3db55-13ce-4bb3-8ce8-0e161c05111f.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "裴婧淑",
+        "商卓妍",
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 49,
+      "episode": 4,
+      "episodeIndex": 3,
+      "storyboardId": 49,
+      "trackId": 1782842519486,
+      "videoId": 56,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\51f3670f-e86e-47f0-9fbe-bddb326299d9.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 50,
+      "episode": 4,
+      "episodeIndex": 4,
+      "storyboardId": 50,
+      "trackId": 1782842519487,
+      "videoId": 57,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\a40afd90-7487-491f-875c-30f7b55b676c.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 51,
+      "episode": 4,
+      "episodeIndex": 5,
+      "storyboardId": 51,
+      "trackId": 1782842519488,
+      "videoId": 58,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\6aaf366e-5cdb-4ba4-b86d-c1b01137e1e0.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 52,
+      "episode": 4,
+      "episodeIndex": 6,
+      "storyboardId": 52,
+      "trackId": 1782842519489,
+      "videoId": 59,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\6532e8f8-86bf-4276-98a6-dda8e5fd66bc.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 53,
+      "episode": 4,
+      "episodeIndex": 7,
+      "storyboardId": 53,
+      "trackId": 1782842519490,
+      "videoId": 60,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\ef44d0ac-b531-4860-8c13-b0b348e5eb69.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "姜丹",
+        "副导演"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 54,
+      "episode": 4,
+      "episodeIndex": 8,
+      "storyboardId": 54,
+      "trackId": 1782842519491,
+      "videoId": 61,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\e2d87fb9-870b-4e16-b74f-09f8315df412.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "sceneNames": [
+        "小院葡萄架下"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 55,
+      "episode": 4,
+      "episodeIndex": 9,
+      "storyboardId": 55,
+      "trackId": 1782842519492,
+      "videoId": 62,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\b88334fd-7e00-4890-9bc5-f77b48b46ed8.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "sceneNames": [
+        "小院葡萄架下"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 56,
+      "episode": 5,
+      "episodeIndex": 1,
+      "storyboardId": 56,
+      "trackId": 1782845711470,
+      "videoId": 63,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\2b17892d-3b7d-4a3c-bbfc-342eb0c1f909.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 57,
+      "episode": 5,
+      "episodeIndex": 2,
+      "storyboardId": 57,
+      "trackId": 1782845711471,
+      "videoId": 64,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\b6af73a6-3a2c-45a1-b769-4f91cb10c07e.mp4",
+      "duration": 10.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 58,
+      "episode": 5,
+      "episodeIndex": 3,
+      "storyboardId": 58,
+      "trackId": 1782845711472,
+      "videoId": 65,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\9d502836-a0c5-48ab-a3c9-abf5ad28a162.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 59,
+      "episode": 5,
+      "episodeIndex": 4,
+      "storyboardId": 59,
+      "trackId": 1782845711473,
+      "videoId": 66,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\ff674a95-814c-4b11-82ba-e4e5700518fd.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 60,
+      "episode": 5,
+      "episodeIndex": 5,
+      "storyboardId": 60,
+      "trackId": 1782845711474,
+      "videoId": 67,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\f715c936-bdd0-41b2-aa40-c8af39563ef5.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 61,
+      "episode": 5,
+      "episodeIndex": 6,
+      "storyboardId": 61,
+      "trackId": 1782845711475,
+      "videoId": 68,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\17d1494a-a680-43b8-a881-d25db60c24a1.mp4",
+      "duration": 8.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 62,
+      "episode": 5,
+      "episodeIndex": 7,
+      "storyboardId": 62,
+      "trackId": 1782845711476,
+      "videoId": 69,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\9e3e0160-05d0-42ab-a156-49abcd6da92c.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "sceneNames": [
+        "嘉宾楼门口"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 63,
+      "episode": 5,
+      "episodeIndex": 8,
+      "storyboardId": 63,
+      "trackId": 1782845711477,
+      "videoId": 70,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\6bbc9ee5-2152-4fbb-87cc-ce7661f266bc.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "sceneNames": [
+        "嘉宾楼门口"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 64,
+      "episode": 5,
+      "episodeIndex": 9,
+      "storyboardId": 64,
+      "trackId": 1782845711478,
+      "videoId": 71,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\c678e738-dcfa-433f-b33a-14071a54453f.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "sceneNames": [
+        "嘉宾楼门口"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 65,
+      "episode": 5,
+      "episodeIndex": 10,
+      "storyboardId": 65,
+      "trackId": 1782845711479,
+      "videoId": 72,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\b2ea5afb-c637-4d86-ad9e-45041ee506b5.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "sceneNames": [
+        "嘉宾楼走廊"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 66,
+      "episode": 5,
+      "episodeIndex": 11,
+      "storyboardId": 66,
+      "trackId": 1782845711480,
+      "videoId": 73,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\d455ff4f-70d1-43d0-aad0-642901e44a0a.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "sceneNames": [
+        "嘉宾楼走廊"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 67,
+      "episode": 5,
+      "episodeIndex": 12,
+      "storyboardId": 67,
+      "trackId": 1782845711481,
+      "videoId": 74,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\73885417-9071-43c3-b583-c2f53a862bd3.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "裴婧淑",
+        "商卓妍",
+        "顾怀安"
+      ],
+      "sceneNames": [
+        "嘉宾楼走廊",
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 68,
+      "episode": 5,
+      "episodeIndex": 13,
+      "storyboardId": 68,
+      "trackId": 1782845711482,
+      "videoId": 75,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\c74324da-52a6-4704-a017-4d75f449b31b.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 69,
+      "episode": 5,
+      "episodeIndex": 14,
+      "storyboardId": 69,
+      "trackId": 1782845711483,
+      "videoId": 76,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\96283e8c-8e21-4f70-888e-e21013b7c9e9.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 70,
+      "episode": 5,
+      "episodeIndex": 15,
+      "storyboardId": 70,
+      "trackId": 1782845711484,
+      "videoId": 77,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\65f3d283-d642-4115-bc5d-46583a81cc19.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 71,
+      "episode": 5,
+      "episodeIndex": 16,
+      "storyboardId": 71,
+      "trackId": 1782845711485,
+      "videoId": 78,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\52ccfe68-adca-42da-8ce8-0d0b483d6744.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 72,
+      "episode": 6,
+      "episodeIndex": 1,
+      "storyboardId": 72,
+      "trackId": 1782849848247,
+      "videoId": 79,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\13e7c0e8-029c-4755-bc8f-6ca905cda165.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "嘉宾楼走廊"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 73,
+      "episode": 6,
+      "episodeIndex": 2,
+      "storyboardId": 73,
+      "trackId": 1782849848248,
+      "videoId": 80,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\8d487624-5456-4577-86a5-2fe4bf2c9d34.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "嘉宾楼走廊"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 74,
+      "episode": 6,
+      "episodeIndex": 3,
+      "storyboardId": 74,
+      "trackId": 1782849848249,
+      "videoId": 81,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5d042abb-3f99-4a12-b25d-b6aee987050e.mp4",
+      "duration": 10.041667,
+      "roleNames": [
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "嘉宾楼走廊"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 75,
+      "episode": 6,
+      "episodeIndex": 4,
+      "storyboardId": 75,
+      "trackId": 1782849848250,
+      "videoId": 82,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\daa76936-c41e-47d4-8b08-bbf169a19248.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "嘉宾楼楼梯口",
+        "小院葡萄架下"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 76,
+      "episode": 6,
+      "episodeIndex": 5,
+      "storyboardId": 76,
+      "trackId": 1782849848251,
+      "videoId": 83,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\99ee090e-17f1-4b37-a8d9-311ba219d3da.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "嘉宾楼楼梯口",
+        "小院葡萄架下"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 77,
+      "episode": 6,
+      "episodeIndex": 6,
+      "storyboardId": 77,
+      "trackId": 1782849848252,
+      "videoId": 84,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\db3131ac-299c-43ae-9e1d-de8760a2fc96.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "嘉宾楼楼梯口",
+        "小院葡萄架下"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 78,
+      "episode": 6,
+      "episodeIndex": 7,
+      "storyboardId": 78,
+      "trackId": 1782849848253,
+      "videoId": 85,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\164834a1-e5b1-483b-b147-242e7b172c5a.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院",
+        "小院葡萄架下"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 79,
+      "episode": 6,
+      "episodeIndex": 8,
+      "storyboardId": 79,
+      "trackId": 1782849848254,
+      "videoId": 86,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\a11e49df-15c0-4f0a-ace5-321ece73db14.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 80,
+      "episode": 6,
+      "episodeIndex": 9,
+      "storyboardId": 80,
+      "trackId": 1782849848255,
+      "videoId": 87,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\b266cff3-5e6c-4539-a126-521a4f3125b5.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 81,
+      "episode": 6,
+      "episodeIndex": 10,
+      "storyboardId": 81,
+      "trackId": 1782849848256,
+      "videoId": 88,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\a9a2759f-0341-42c2-b74b-a53c63e41f90.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 82,
+      "episode": 6,
+      "episodeIndex": 11,
+      "storyboardId": 82,
+      "trackId": 1782849848257,
+      "videoId": 89,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\82b28d52-40fe-4ac4-8933-77409cba3421.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 83,
+      "episode": 6,
+      "episodeIndex": 12,
+      "storyboardId": 83,
+      "trackId": 1782849848258,
+      "videoId": 90,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\b7d9dfe3-c883-4c6d-8de5-aa67bca1db3b.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 84,
+      "episode": 6,
+      "episodeIndex": 13,
+      "storyboardId": 84,
+      "trackId": 1782849848259,
+      "videoId": 91,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\67c102d9-303a-4c6a-af20-c9c05e20bd57.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 85,
+      "episode": 6,
+      "episodeIndex": 14,
+      "storyboardId": 85,
+      "trackId": 1782849848260,
+      "videoId": 92,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\93f51009-0030-4a8b-b16b-47b203bc3a38.mp4",
+      "duration": 8.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 86,
+      "episode": 7,
+      "episodeIndex": 1,
+      "storyboardId": 86,
+      "trackId": 1782854653965,
+      "videoId": 93,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\d001ce53-c88b-4e9d-9744-27d2d96982ac.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 87,
+      "episode": 7,
+      "episodeIndex": 2,
+      "storyboardId": 87,
+      "trackId": 1782854653966,
+      "videoId": 94,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\f8906377-20ed-4ef6-9889-206d2a2a0381.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 88,
+      "episode": 7,
+      "episodeIndex": 3,
+      "storyboardId": 88,
+      "trackId": 1782854653967,
+      "videoId": 95,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\c88f5191-5155-4cad-ba01-3ef6e5006d2f.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "小院葡萄架下"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 89,
+      "episode": 7,
+      "episodeIndex": 4,
+      "storyboardId": 89,
+      "trackId": 1782854653968,
+      "videoId": 96,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\4f4efa71-1ef0-48d9-9292-e4aa2e68cdb2.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "小院葡萄架下"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 90,
+      "episode": 7,
+      "episodeIndex": 5,
+      "storyboardId": 90,
+      "trackId": 1782854653969,
+      "videoId": 97,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\fd9d7f6d-cc3f-4e4d-ba15-151621a4ef42.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "小院葡萄架下"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 91,
+      "episode": 7,
+      "episodeIndex": 6,
+      "storyboardId": 91,
+      "trackId": 1782854653970,
+      "videoId": 98,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\c0db5ebd-776a-4b09-9ea8-9494f87dd39f.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "院门外停车位"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 92,
+      "episode": 7,
+      "episodeIndex": 7,
+      "storyboardId": 92,
+      "trackId": 1782854653971,
+      "videoId": 99,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\24c64830-dcd0-42d6-b118-e263017f9bd9.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "院门外停车位"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 93,
+      "episode": 7,
+      "episodeIndex": 8,
+      "storyboardId": 93,
+      "trackId": 1782854653972,
+      "videoId": 100,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\ac477c61-e84a-4962-b95f-aef9c2e7831c.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "院门外停车位"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 94,
+      "episode": 7,
+      "episodeIndex": 9,
+      "storyboardId": 94,
+      "trackId": 1782854653973,
+      "videoId": 101,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\93d2cba9-5e91-4f06-b36f-fe138b008305.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "商卓妍房间门口"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 95,
+      "episode": 7,
+      "episodeIndex": 10,
+      "storyboardId": 95,
+      "trackId": 1782854653974,
+      "videoId": 102,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\8aff1d5f-ae3e-4d22-85fa-514be1c06db0.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "商卓妍房间门口"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 96,
+      "episode": 7,
+      "episodeIndex": 11,
+      "storyboardId": 96,
+      "trackId": 1782854653975,
+      "videoId": 103,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\fdfb1812-e814-4a72-aa92-40ffbbdedd34.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "商卓妍房间门口"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 97,
+      "episode": 7,
+      "episodeIndex": 12,
+      "storyboardId": 97,
+      "trackId": 1782854653976,
+      "videoId": 104,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\6c1095a2-91b8-4562-a5dd-53506322735b.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师",
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "节目组监控间",
+        "水晶小屋小院"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 98,
+      "episode": 7,
+      "episodeIndex": 13,
+      "storyboardId": 98,
+      "trackId": 1782854653977,
+      "videoId": 105,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\31ff002d-8ca0-4de6-9002-f151bc941685.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师",
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 99,
+      "episode": 7,
+      "episodeIndex": 14,
+      "storyboardId": 99,
+      "trackId": 1782854653978,
+      "videoId": 106,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\0b640ae0-0696-4bd0-a03a-c13dd2f2e618.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师",
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 100,
+      "episode": 8,
+      "episodeIndex": 1,
+      "storyboardId": 100,
+      "trackId": 1782858757532,
+      "videoId": 107,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\0c61ced6-2387-425d-8591-b45815edb319.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "村口石板路"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 101,
+      "episode": 8,
+      "episodeIndex": 2,
+      "storyboardId": 101,
+      "trackId": 1782858757533,
+      "videoId": 108,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\c7ffc808-54f9-4c44-87d8-ccdac16504d5.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "村口石板路"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 102,
+      "episode": 8,
+      "episodeIndex": 3,
+      "storyboardId": 102,
+      "trackId": 1782858757534,
+      "videoId": 109,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\bb83ccba-1d69-4b8d-9dc6-3eb7bf1634c3.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 103,
+      "episode": 8,
+      "episodeIndex": 4,
+      "storyboardId": 103,
+      "trackId": 1782858757535,
+      "videoId": 110,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\3f495ef5-3241-4e39-93e7-a64c8a35844a.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 104,
+      "episode": 8,
+      "episodeIndex": 5,
+      "storyboardId": 104,
+      "trackId": 1782858757536,
+      "videoId": 111,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\a7f8a775-4b22-48f4-9d2e-72839a7eaa99.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "村口小商店"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 105,
+      "episode": 8,
+      "episodeIndex": 6,
+      "storyboardId": 105,
+      "trackId": 1782858757537,
+      "videoId": 112,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\2180a0ff-b79a-421a-8f51-8be95c399ce6.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [
+        "村口小商店"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 106,
+      "episode": 8,
+      "episodeIndex": 7,
+      "storyboardId": 106,
+      "trackId": 1782858757538,
+      "videoId": 113,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\1dc6f53b-cb16-4f12-84a6-c30e910e1356.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 107,
+      "episode": 8,
+      "episodeIndex": 8,
+      "storyboardId": 107,
+      "trackId": 1782858757539,
+      "videoId": 114,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\35cbbf82-2e2d-4ef8-bcab-a6eaa50e00b4.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑"
+      ],
+      "sceneNames": [],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 108,
+      "episode": 8,
+      "episodeIndex": 9,
+      "storyboardId": 108,
+      "trackId": 1782858757540,
+      "videoId": 115,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\0df68772-4deb-40fc-bbbe-1adbcc72b35f.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "sceneNames": [],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 109,
+      "episode": 8,
+      "episodeIndex": 10,
+      "storyboardId": 109,
+      "trackId": 1782858757541,
+      "videoId": 116,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\e0aad5ed-f81f-455a-b74e-0086194a555b.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "sceneNames": [],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 110,
+      "episode": 8,
+      "episodeIndex": 11,
+      "storyboardId": 110,
+      "trackId": 1782858757542,
+      "videoId": 117,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\54bd9691-4e87-4e1c-bfdd-885e87ea38b6.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍"
+      ],
+      "sceneNames": [],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 111,
+      "episode": 8,
+      "episodeIndex": 12,
+      "storyboardId": 111,
+      "trackId": 1782858757543,
+      "videoId": 118,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\bae45135-d26a-42b8-8822-0c56e731a763.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "村口小商店"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 112,
+      "episode": 8,
+      "episodeIndex": 13,
+      "storyboardId": 112,
+      "trackId": 1782858757544,
+      "videoId": 119,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\a83594e4-6528-4099-bddd-cce49187e5e1.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍",
+        "裴雅"
+      ],
+      "sceneNames": [],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 113,
+      "episode": 8,
+      "episodeIndex": 14,
+      "storyboardId": 113,
+      "trackId": 1782858757545,
+      "videoId": 120,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\9c23b6b5-16d8-46d5-b4ba-8efa92d1600d.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍",
+        "裴雅"
+      ],
+      "sceneNames": [],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 114,
+      "episode": 8,
+      "episodeIndex": 15,
+      "storyboardId": 114,
+      "trackId": 1782858757546,
+      "videoId": 121,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\15520fed-23f3-42af-a24c-e19278ed8c4b.mp4",
+      "duration": 12.041667,
+      "roleNames": [
+        "姜丹",
+        "顾怀安",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 115,
+      "episode": 9,
+      "episodeIndex": 1,
+      "storyboardId": 115,
+      "trackId": 1782862979223,
+      "videoId": 122,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5bd68cd1-8964-4c21-b1c5-701c9dcb6eb6.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "村口小商店"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 116,
+      "episode": 9,
+      "episodeIndex": 2,
+      "storyboardId": 116,
+      "trackId": 1782862979224,
+      "videoId": 123,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\fc7764e7-6ffe-45e9-acea-ceb7a759cedc.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "裴婧淑",
+        "商卓妍",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "村口小商店"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 117,
+      "episode": 9,
+      "episodeIndex": 3,
+      "storyboardId": 117,
+      "trackId": 1782862979225,
+      "videoId": 124,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\e64e1c5e-6159-456e-87fc-e47bb868e853.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "小商店收银台"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 118,
+      "episode": 9,
+      "episodeIndex": 4,
+      "storyboardId": 118,
+      "trackId": 1782862979226,
+      "videoId": 125,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\cd6d7d49-cb15-410a-98f6-a16eeaad5ea8.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "小商店收银台"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 119,
+      "episode": 9,
+      "episodeIndex": 5,
+      "storyboardId": 119,
+      "trackId": 1782862979227,
+      "videoId": 126,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\7f0ecfb2-b0fd-4c7e-96e8-5a579531ecc9.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 120,
+      "episode": 9,
+      "episodeIndex": 6,
+      "storyboardId": 120,
+      "trackId": 1782862979228,
+      "videoId": 127,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\5257b67a-5350-45d2-887b-3a6cdc9611da.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 121,
+      "episode": 9,
+      "episodeIndex": 7,
+      "storyboardId": 121,
+      "trackId": 1782862979229,
+      "videoId": 128,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\b5e45281-e873-41a1-8a97-b6ba8d27fd2f.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "小商店收银台"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 122,
+      "episode": 9,
+      "episodeIndex": 8,
+      "storyboardId": 122,
+      "trackId": 1782862979230,
+      "videoId": 129,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\9e472541-b381-45e9-9cc9-93d39fd28934.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "小商店收银台"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 123,
+      "episode": 9,
+      "episodeIndex": 9,
+      "storyboardId": 123,
+      "trackId": 1782862979231,
+      "videoId": 130,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\a8b78475-8c4f-4efa-92ad-92b6e4b7c6a6.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "小商店收银台"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 124,
+      "episode": 9,
+      "episodeIndex": 10,
+      "storyboardId": 124,
+      "trackId": 1782862979232,
+      "videoId": 131,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\625e9a4b-eba1-4f83-8199-1d034671ce09.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "小商店收银台",
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 125,
+      "episode": 10,
+      "episodeIndex": 1,
+      "storyboardId": 125,
+      "trackId": 1782866151661,
+      "videoId": 132,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\4317a9c8-5890-42cd-9d89-b52b059f3f48.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "村口小商店"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 126,
+      "episode": 10,
+      "episodeIndex": 2,
+      "storyboardId": 126,
+      "trackId": 1782866151662,
+      "videoId": 133,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\61fabd7a-60eb-47ef-b16a-b72a9c1fcc18.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "村口小商店"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 127,
+      "episode": 10,
+      "episodeIndex": 3,
+      "storyboardId": 127,
+      "trackId": 1782866151663,
+      "videoId": 134,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\6bdf7d0a-11a9-484b-a1c7-255fc971ede6.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 128,
+      "episode": 10,
+      "episodeIndex": 4,
+      "storyboardId": 128,
+      "trackId": 1782866151664,
+      "videoId": 135,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\0b5a6eaa-3ead-4f0e-b7b3-5a62822d509d.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "姜丹",
+        "剪辑师"
+      ],
+      "sceneNames": [
+        "节目组监控间"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 129,
+      "episode": 10,
+      "episodeIndex": 5,
+      "storyboardId": 129,
+      "trackId": 1782866151665,
+      "videoId": 136,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\ce6507a7-ff70-492e-985f-933582358091.mp4",
+      "duration": 14.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "小商店收银台"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 130,
+      "episode": 10,
+      "episodeIndex": 6,
+      "storyboardId": 130,
+      "trackId": 1782866151666,
+      "videoId": 137,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\88db4150-9fb9-44f2-b585-60d18f56d863.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "小商店收银台"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 131,
+      "episode": 10,
+      "episodeIndex": 7,
+      "storyboardId": 131,
+      "trackId": 1782866151667,
+      "videoId": 138,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\fdc71cb5-88ab-49cb-9b92-20abd648321b.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "小商店收银台"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 132,
+      "episode": 10,
+      "episodeIndex": 8,
+      "storyboardId": 132,
+      "trackId": 1782866151668,
+      "videoId": 139,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\d54d0221-9c1f-4b77-8046-876773c23621.mp4",
+      "duration": 13.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "小商店收银台"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 133,
+      "episode": 10,
+      "episodeIndex": 9,
+      "storyboardId": 133,
+      "trackId": 1782866151669,
+      "videoId": 140,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\d24e3244-a6a2-4290-9416-c13bd7808bc9.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "村口小商店"
+      ],
+      "trimStartSeconds": 0
+    },
+    {
+      "globalIndex": 134,
+      "episode": 10,
+      "episodeIndex": 10,
+      "storyboardId": 134,
+      "trackId": 1782866151670,
+      "videoId": 141,
+      "localPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\23513711-e6f3-4ffc-b5d1-ba446b83a1e6.mp4",
+      "duration": 15.041667,
+      "roleNames": [
+        "顾怀安",
+        "商卓妍",
+        "裴婧淑",
+        "裴雅"
+      ],
+      "sceneNames": [
+        "村口小商店"
+      ],
+      "trimStartSeconds": 0
+    }
+  ]
+}

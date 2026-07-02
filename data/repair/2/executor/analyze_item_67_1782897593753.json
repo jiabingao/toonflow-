@@ -1,0 +1,134 @@
+{
+  "runId": 2,
+  "itemId": 67,
+  "projectId": 1782784147643,
+  "sourceVideoAbsPath": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\oss\\1782784147643\\video\\c31dba2e-6c74-4fb1-a3c4-3aaa358c0aa7.mp4",
+  "outputAbsPath": "",
+  "itemAction": "regenerate",
+  "issueType": "lip_sync,wardrobe_drift,transition_audio,continuity_or_prop,story_logic",
+  "proposalJson": {
+    "trackId": 1782837465287,
+    "scriptId": 3,
+    "selectedVideoId": 52,
+    "selectedVideoPath": "/1782784147643/video/c31dba2e-6c74-4fb1-a3c4-3aaa358c0aa7.mp4",
+    "storyboardIds": [
+      45
+    ],
+    "action": "regenerate",
+    "issues": [
+      {
+        "type": "lip_sync",
+        "severity": "high",
+        "action": "lip_sync_or_regenerate",
+        "reason": "Dialogue exists but visible mouth motion may be missing or weak.",
+        "capabilities": [
+          "transcriber",
+          "face_tracker",
+          "lip_sync",
+          "visual_qa"
+        ]
+      },
+      {
+        "type": "wardrobe_drift",
+        "severity": "high",
+        "action": "prompt_anchor_regenerate",
+        "reason": "Character wardrobe or accessory consistency needs a locked anchor.",
+        "capabilities": [
+          "frame_sampler",
+          "face_tracker",
+          "visual_qa"
+        ]
+      },
+      {
+        "type": "transition_audio",
+        "severity": "medium",
+        "action": "edit",
+        "reason": "Continuity can often be repaired with transitions, black frames, empty shots, and audio smoothing.",
+        "capabilities": [
+          "scene_detect",
+          "video_stitch",
+          "audio_energy",
+          "audio_mixer",
+          "color_grade"
+        ]
+      },
+      {
+        "type": "continuity_or_prop",
+        "severity": "high",
+        "action": "bridge_or_regenerate",
+        "reason": "Missing action beat, impossible prop placement, duplicated character, or continuity jump.",
+        "capabilities": [
+          "video_understand",
+          "composition_validator",
+          "cinematic_pipeline_director"
+        ]
+      },
+      {
+        "type": "story_logic",
+        "severity": "medium",
+        "action": "prompt_rewrite_or_regenerate",
+        "reason": "Scene staging logic should be rewritten before regeneration.",
+        "capabilities": [
+          "video_understand",
+          "cinematic_pipeline_director"
+        ]
+      }
+    ],
+    "promptPatch": "真人都市综艺幕后剧情片质感，真人实拍电影摄影，当代中国节目组监控间，16:9，14秒连续镜头，不切镜。使用角色参考：姜丹、副导演；使用场景参考：节目组监控间；使用道具参考：对讲机。只保留姜丹和副导演两名剧情人物，禁止无关人物、字幕、水印、LOGO、分屏、边框、AI感假面、肢体畸形。\n\n镜头从节目组监控间的大屏右侧开始，屏幕上实时热度词条逐行滴答点亮，右侧关键词条轻微放大一拍，依次出现可读中文词条：「裴婧淑嗑瓜子？」「拖鞋哥原味瓜子」「顾怀安隐藏关系？」；监控画面冷蓝光映在姜丹脸侧，她的眼神先震惊，瞳孔微缩，随后一点点变成兴奋，嘴角克制上扬。摄影机缓慢推近并轻微横移，焦点从屏幕词条平滑转到姜丹的眼睛，浅景深，屏幕光冷白，主控台按钮有微弱指示灯反光。\n\n第6秒左右，姜丹握紧对讲机，身体明显前倾，目光锁住顾怀安所在机位方向，手指压下对讲机按键，声音果断低沉：“所有机位跟住。” 对讲机传出短促电流声，主控台按钮声轻响。镜头继续推近到姜丹近景，保留她真实皮肤纹理、眼下细纹、自然碎发和衣料褶皱，表情从兴奋转为精准判断的掌控感。\n\n第10秒左右，摄影机横移带出副导演进入画面，形成双人中近景。副导演愣了一下，视线在监控大屏上裴婧淑和顾怀安两个画面区域之间来回扫动，手上动作停顿，迟疑地问：“跟谁？” 姜丹没有移开视线，仍盯着顾怀安所在机位，语气冷静而笃定：“顾怀安。” 副导演立刻反应过来，微微点头准备执行。环境音为监控间低频电流声、短促应答声、设备风扇声和热度提示声。\n\n摄影风格：live-action urban cinema, real human actors photography, contemporary Chinese urban setting, cinematic color science, natural light and practical lighting, shallow depth of field, handheld camera breathing, smooth Steadicam movement, film grain texture, motion blur for video, cinematic frame rate, non-CGI non-rendered。画面冷暖对比，屏幕冷光为主，桌面实用灯与控制台按钮形成局部暖点，高光不过曝，暗部保留层次，真实监控间空间感，紧张、兴奋、幕后操盘感逐步增强。\n画面风格和类型: 言情, realpeople_modern_city, 高清画质, 电影感构图, 单镜头完整连续画面, 16:9\n生成一张用于视频生产的分镜图。画面必须严格对应当前分镜，不要扩写其它剧情，不要混入无关角色。\n参考图绑定:\n@图1 为角色「姜丹」参考图；用途：锁定人物身份、脸型、发型、服装与体态。描述：女性，恋综导演，常戴耳麦站在监控台前，神情精明果断，冷光下显得强势敏锐。。原提示词摘要：女性真人都市人物肖像系列，角色名称姜丹，真人实拍摄影，棚拍柔光，中灰无缝背景纸，人物参考板排版，\ncharacter portrait series, live-action photography, studio soft lighting, seamless grey backdrop, character reference sheet,\n同一画面从左至右并排：近景特写+正面全身+侧面全身+背面全身，\n都市干练型亚洲女性面孔，利落面部轮廓、清晰但不宽大的下颌角、结构明确的面中、偏长眼型、尖锐内眼角、微扬眼尾、...\n@图2 为角色「副导演」参考图；用途：锁定人物身份、脸型、发型、服装与体态。描述：男性，节目组副导演，常在监控间盯数据与机位调度，穿工作装，神态紧张谨慎。。原提示词摘要：男性真人都市人物肖像系列，真人实拍摄影，棚拍柔光，中灰无缝背景纸，人物参考板排版，\ncharacter portrait series, live-action photography, studio soft lighting, seamless grey backdrop, character reference sheet,\n同一画面从左至右并排：近景特写+正面全身+侧面全身+背面全身，\n节目组副导演气质，长期在监控间盯数据与机位调度的紧张谨慎状态，亚洲男性面孔，清瘦利落的面部结构，颧骨清晰，下颌线干净但不过...\n@图3 为场景「节目组监控间」参考图；用途：锁定空间结构、陈设、时代与环境语义。描述：冷白灯照亮的导播监控室，墙面布满多块屏幕、弹幕数据与热度曲线，主控台设备密集。。原提示词摘要：真人都市场景全景摄影，单张广角全景，非3D渲染非CG非建模，\n室内场景，中国当代都市真实节目组导播监控间，\n冬季，深夜，室外无雨但窗外城市冷雾微弱，\n天花板冷白LED灯管自上方均匀排列照亮主控台，墙面监看屏幕发出低亮度冷蓝面光，设备指示灯形成细小红绿光点，光的方向和色温可追溯、非全局均匀光，\n广角24-28mm镜头、全景深f/8-f/11、空间纵深完整、前景到后景全部清晰，\n前景半开的隔音门框与一角凌乱线缆形成画框元素、中景密集主控台、调音台、切换台、键盘、耳机、对讲机、纸杯与便签残留，后景整面监控屏墙与玻璃隔断外...\n@图4 为道具「对讲机」参考图；用途：锁定道具外观、材质、尺度与使用状态。描述：姜丹手中的黑色节目组对讲机，常贴近唇边下达机位和剪辑指令，是导演调度核心道具。。原提示词摘要：真人都市道具实物产品摄影，单张静物展示，非3D渲染非CG非建模，\n黑色节目组对讲机，哑光黑色工程塑料外壳、橡胶按键、短天线、金属背夹与磨砂小屏幕，机身边角轻微磕碰、按键表面有长期按压磨亮痕迹、缝隙里有细微灰尘、背夹金属处有划痕，侧面贴着磨损的中文频道标签“导播组 / 机位调度”，日常拍摄现场反复使用后的状态，\n道具独立展示，放置在浅木纹桌面上，\n自然窗光45°侧入，浅景深 f/2.8-f/5.6，柔和自然阴影，\n塑料注塑纹理清晰、橡胶按键微哑光、金属背夹自然反光不过曝、屏幕表面有细微指纹与划痕，\n日常使用痕迹可见、...\n当前分镜:\n项目: 恋综\n分组: 17\n时长: 14秒\n| 序号 | 画面描述 | 时长 | 景别 | 运镜 | 台词 | 音效 |\n|---|---|---:|---|---|---|---|\n| 1 | 大屏右侧实时词条逐行点亮，关键词条放大一拍；姜丹的眼神从震惊一点点变成兴奋。 | 6s | 屏幕特写 | 缓推 | 屏幕词条：『裴婧淑嗑瓜子？』<br>屏幕词条：『拖鞋哥原味瓜子』<br>屏幕词条：『顾怀安隐藏关系？』 | 音效：词条滴答点亮声、热度提示声 |\n| 2 | 姜丹握紧对讲机，身体前倾，目光锁住顾怀安所在机位；副导演等待指令。 | 4s | 姜丹近景 | 推近 | 姜丹：『所有机位跟住。』 | 音效：对讲机电流声、主控台按钮声 |\n| 3 | 副导演愣了一下，视线在裴婧淑和顾怀安两个画面间来回；姜丹没有移开视线。 | 4s | 双人中近景 | 横移 | 副导演：『跟谁？』<br>姜丹：『顾怀安。』 | 环境音：监控间短促应答声 |\n构图与连续性要求:\n1. 单镜头、单画幅、无宫格、无拼贴、无分屏、无字幕、无水印、无文字说明。\n2. 参考图只作为人物身份、服装、场景结构和道具尺度的约束，禁止把参考图界面、边框、多视角排版复制进成片。\n3. 人物必须使用参考图中的同一身份、脸型、发型、服饰状态和体态比例；远景也要保持人物与场景融合自然，不能像抠图。\n4. 道具尺度遵循真实透视，不夸张放大；除非分镜明确要求特写，否则不要让道具遮挡主体。\n5. 场景必须与参考图空间一致，只根据当前分镜改变机位、景别、人物动作和情绪。\n6. 只呈现当前分镜首帧最关键的一瞬，动作清晰、叙事可读、画面干净。\nRepair constraints:\nBind the visible speaker to the dialogue; only the speaking character moves lips.\nKeep face, hair, wardrobe, accessories, body count, and prop physics consistent.\nUse smooth first-frame and last-frame continuity with previous and next shots.\nUse physically plausible object placement; suitcase stays on the floor, never hanging on wall or door.\nNegative: duplicated person, wrong speaker, vanished glasses, outfit color drift, sudden character teleport.\nIf dialogue exists, the speaking character must have visible lip movement.\nDesign a soft transition or insert a brief black card / empty shot where continuity jumps.",
+    "capabilities": [
+      "audio_energy",
+      "audio_mixer",
+      "cinematic_pipeline_director",
+      "color_grade",
+      "composition_validator",
+      "face_tracker",
+      "frame_sampler",
+      "lip_sync",
+      "scene_detect",
+      "transcriber",
+      "video_stitch",
+      "video_understand",
+      "visual_qa"
+    ],
+    "editDecision": null,
+    "regeneratePayload": {
+      "trackId": 1782837465287,
+      "storyboardIds": [
+        45
+      ],
+      "prompt": "真人都市综艺幕后剧情片质感，真人实拍电影摄影，当代中国节目组监控间，16:9，14秒连续镜头，不切镜。使用角色参考：姜丹、副导演；使用场景参考：节目组监控间；使用道具参考：对讲机。只保留姜丹和副导演两名剧情人物，禁止无关人物、字幕、水印、LOGO、分屏、边框、AI感假面、肢体畸形。\n\n镜头从节目组监控间的大屏右侧开始，屏幕上实时热度词条逐行滴答点亮，右侧关键词条轻微放大一拍，依次出现可读中文词条：「裴婧淑嗑瓜子？」「拖鞋哥原味瓜子」「顾怀安隐藏关系？」；监控画面冷蓝光映在姜丹脸侧，她的眼神先震惊，瞳孔微缩，随后一点点变成兴奋，嘴角克制上扬。摄影机缓慢推近并轻微横移，焦点从屏幕词条平滑转到姜丹的眼睛，浅景深，屏幕光冷白，主控台按钮有微弱指示灯反光。\n\n第6秒左右，姜丹握紧对讲机，身体明显前倾，目光锁住顾怀安所在机位方向，手指压下对讲机按键，声音果断低沉：“所有机位跟住。” 对讲机传出短促电流声，主控台按钮声轻响。镜头继续推近到姜丹近景，保留她真实皮肤纹理、眼下细纹、自然碎发和衣料褶皱，表情从兴奋转为精准判断的掌控感。\n\n第10秒左右，摄影机横移带出副导演进入画面，形成双人中近景。副导演愣了一下，视线在监控大屏上裴婧淑和顾怀安两个画面区域之间来回扫动，手上动作停顿，迟疑地问：“跟谁？” 姜丹没有移开视线，仍盯着顾怀安所在机位，语气冷静而笃定：“顾怀安。” 副导演立刻反应过来，微微点头准备执行。环境音为监控间低频电流声、短促应答声、设备风扇声和热度提示声。\n\n摄影风格：live-action urban cinema, real human actors photography, contemporary Chinese urban setting, cinematic color science, natural light and practical lighting, shallow depth of field, handheld camera breathing, smooth Steadicam movement, film grain texture, motion blur for video, cinematic frame rate, non-CGI non-rendered。画面冷暖对比，屏幕冷光为主，桌面实用灯与控制台按钮形成局部暖点，高光不过曝，暗部保留层次，真实监控间空间感，紧张、兴奋、幕后操盘感逐步增强。\n画面风格和类型: 言情, realpeople_modern_city, 高清画质, 电影感构图, 单镜头完整连续画面, 16:9\n生成一张用于视频生产的分镜图。画面必须严格对应当前分镜，不要扩写其它剧情，不要混入无关角色。\n参考图绑定:\n@图1 为角色「姜丹」参考图；用途：锁定人物身份、脸型、发型、服装与体态。描述：女性，恋综导演，常戴耳麦站在监控台前，神情精明果断，冷光下显得强势敏锐。。原提示词摘要：女性真人都市人物肖像系列，角色名称姜丹，真人实拍摄影，棚拍柔光，中灰无缝背景纸，人物参考板排版，\ncharacter portrait series, live-action photography, studio soft lighting, seamless grey backdrop, character reference sheet,\n同一画面从左至右并排：近景特写+正面全身+侧面全身+背面全身，\n都市干练型亚洲女性面孔，利落面部轮廓、清晰但不宽大的下颌角、结构明确的面中、偏长眼型、尖锐内眼角、微扬眼尾、...\n@图2 为角色「副导演」参考图；用途：锁定人物身份、脸型、发型、服装与体态。描述：男性，节目组副导演，常在监控间盯数据与机位调度，穿工作装，神态紧张谨慎。。原提示词摘要：男性真人都市人物肖像系列，真人实拍摄影，棚拍柔光，中灰无缝背景纸，人物参考板排版，\ncharacter portrait series, live-action photography, studio soft lighting, seamless grey backdrop, character reference sheet,\n同一画面从左至右并排：近景特写+正面全身+侧面全身+背面全身，\n节目组副导演气质，长期在监控间盯数据与机位调度的紧张谨慎状态，亚洲男性面孔，清瘦利落的面部结构，颧骨清晰，下颌线干净但不过...\n@图3 为场景「节目组监控间」参考图；用途：锁定空间结构、陈设、时代与环境语义。描述：冷白灯照亮的导播监控室，墙面布满多块屏幕、弹幕数据与热度曲线，主控台设备密集。。原提示词摘要：真人都市场景全景摄影，单张广角全景，非3D渲染非CG非建模，\n室内场景，中国当代都市真实节目组导播监控间，\n冬季，深夜，室外无雨但窗外城市冷雾微弱，\n天花板冷白LED灯管自上方均匀排列照亮主控台，墙面监看屏幕发出低亮度冷蓝面光，设备指示灯形成细小红绿光点，光的方向和色温可追溯、非全局均匀光，\n广角24-28mm镜头、全景深f/8-f/11、空间纵深完整、前景到后景全部清晰，\n前景半开的隔音门框与一角凌乱线缆形成画框元素、中景密集主控台、调音台、切换台、键盘、耳机、对讲机、纸杯与便签残留，后景整面监控屏墙与玻璃隔断外...\n@图4 为道具「对讲机」参考图；用途：锁定道具外观、材质、尺度与使用状态。描述：姜丹手中的黑色节目组对讲机，常贴近唇边下达机位和剪辑指令，是导演调度核心道具。。原提示词摘要：真人都市道具实物产品摄影，单张静物展示，非3D渲染非CG非建模，\n黑色节目组对讲机，哑光黑色工程塑料外壳、橡胶按键、短天线、金属背夹与磨砂小屏幕，机身边角轻微磕碰、按键表面有长期按压磨亮痕迹、缝隙里有细微灰尘、背夹金属处有划痕，侧面贴着磨损的中文频道标签“导播组 / 机位调度”，日常拍摄现场反复使用后的状态，\n道具独立展示，放置在浅木纹桌面上，\n自然窗光45°侧入，浅景深 f/2.8-f/5.6，柔和自然阴影，\n塑料注塑纹理清晰、橡胶按键微哑光、金属背夹自然反光不过曝、屏幕表面有细微指纹与划痕，\n日常使用痕迹可见、...\n当前分镜:\n项目: 恋综\n分组: 17\n时长: 14秒\n| 序号 | 画面描述 | 时长 | 景别 | 运镜 | 台词 | 音效 |\n|---|---|---:|---|---|---|---|\n| 1 | 大屏右侧实时词条逐行点亮，关键词条放大一拍；姜丹的眼神从震惊一点点变成兴奋。 | 6s | 屏幕特写 | 缓推 | 屏幕词条：『裴婧淑嗑瓜子？』<br>屏幕词条：『拖鞋哥原味瓜子』<br>屏幕词条：『顾怀安隐藏关系？』 | 音效：词条滴答点亮声、热度提示声 |\n| 2 | 姜丹握紧对讲机，身体前倾，目光锁住顾怀安所在机位；副导演等待指令。 | 4s | 姜丹近景 | 推近 | 姜丹：『所有机位跟住。』 | 音效：对讲机电流声、主控台按钮声 |\n| 3 | 副导演愣了一下，视线在裴婧淑和顾怀安两个画面间来回；姜丹没有移开视线。 | 4s | 双人中近景 | 横移 | 副导演：『跟谁？』<br>姜丹：『顾怀安。』 | 环境音：监控间短促应答声 |\n构图与连续性要求:\n1. 单镜头、单画幅、无宫格、无拼贴、无分屏、无字幕、无水印、无文字说明。\n2. 参考图只作为人物身份、服装、场景结构和道具尺度的约束，禁止把参考图界面、边框、多视角排版复制进成片。\n3. 人物必须使用参考图中的同一身份、脸型、发型、服饰状态和体态比例；远景也要保持人物与场景融合自然，不能像抠图。\n4. 道具尺度遵循真实透视，不夸张放大；除非分镜明确要求特写，否则不要让道具遮挡主体。\n5. 场景必须与参考图空间一致，只根据当前分镜改变机位、景别、人物动作和情绪。\n6. 只呈现当前分镜首帧最关键的一瞬，动作清晰、叙事可读、画面干净。\nRepair constraints:\nBind the visible speaker to the dialogue; only the speaking character moves lips.\nKeep face, hair, wardrobe, accessories, body count, and prop physics consistent.\nUse smooth first-frame and last-frame continuity with previous and next shots.\nUse physically plausible object placement; suitcase stays on the floor, never hanging on wall or door.\nNegative: duplicated person, wrong speaker, vanished glasses, outfit color drift, sudden character teleport.\nIf dialogue exists, the speaking character must have visible lip movement.\nDesign a soft transition or insert a brief black card / empty shot where continuity jumps.",
+      "duration": 14,
+      "reason": "lip_sync,wardrobe_drift,transition_audio,continuity_or_prop,story_logic",
+      "modelSystem": "Toonflow current project video model; OpenMontage only supplies prompt/reference strategy."
+    }
+  },
+  "storyboardContext": {
+    "id": 45,
+    "scriptId": 3,
+    "prompt": "画面风格和类型: 言情, realpeople_modern_city, 高清画质, 电影感构图, 单镜头完整连续画面, 16:9\n生成一张用于视频生产的分镜图。画面必须严格对应当前分镜，不要扩写其它剧情，不要混入无关角色。\n参考图绑定:\n@图1 为角色「姜丹」参考图；用途：锁定人物身份、脸型、发型、服装与体态。描述：女性，恋综导演，常戴耳麦站在监控台前，神情精明果断，冷光下显得强势敏锐。。原提示词摘要：女性真人都市人物肖像系列，角色名称姜丹，真人实拍摄影，棚拍柔光，中灰无缝背景纸，人物参考板排版，\ncharacter portrait series, live-action photography, studio soft lighting, seamless grey backdrop, character reference sheet,\n同一画面从左至右并排：近景特写+正面全身+侧面全身+背面全身，\n都市干练型亚洲女性面孔，利落面部轮廓、清晰但不宽大的下颌角、结构明确的面中、偏长眼型、尖锐内眼角、微扬眼尾、...\n@图2 为角色「副导演」参考图；用途：锁定人物身份、脸型、发型、服装与体态。描述：男性，节目组副导演，常在监控间盯数据与机位调度，穿工作装，神态紧张谨慎。。原提示词摘要：男性真人都市人物肖像系列，真人实拍摄影，棚拍柔光，中灰无缝背景纸，人物参考板排版，\ncharacter portrait series, live-action photography, studio soft lighting, seamless grey backdrop, character reference sheet,\n同一画面从左至右并排：近景特写+正面全身+侧面全身+背面全身，\n节目组副导演气质，长期在监控间盯数据与机位调度的紧张谨慎状态，亚洲男性面孔，清瘦利落的面部结构，颧骨清晰，下颌线干净但不过...\n@图3 为场景「节目组监控间」参考图；用途：锁定空间结构、陈设、时代与环境语义。描述：冷白灯照亮的导播监控室，墙面布满多块屏幕、弹幕数据与热度曲线，主控台设备密集。。原提示词摘要：真人都市场景全景摄影，单张广角全景，非3D渲染非CG非建模，\n室内场景，中国当代都市真实节目组导播监控间，\n冬季，深夜，室外无雨但窗外城市冷雾微弱，\n天花板冷白LED灯管自上方均匀排列照亮主控台，墙面监看屏幕发出低亮度冷蓝面光，设备指示灯形成细小红绿光点，光的方向和色温可追溯、非全局均匀光，\n广角24-28mm镜头、全景深f/8-f/11、空间纵深完整、前景到后景全部清晰，\n前景半开的隔音门框与一角凌乱线缆形成画框元素、中景密集主控台、调音台、切换台、键盘、耳机、对讲机、纸杯与便签残留，后景整面监控屏墙与玻璃隔断外...\n@图4 为道具「对讲机」参考图；用途：锁定道具外观、材质、尺度与使用状态。描述：姜丹手中的黑色节目组对讲机，常贴近唇边下达机位和剪辑指令，是导演调度核心道具。。原提示词摘要：真人都市道具实物产品摄影，单张静物展示，非3D渲染非CG非建模，\n黑色节目组对讲机，哑光黑色工程塑料外壳、橡胶按键、短天线、金属背夹与磨砂小屏幕，机身边角轻微磕碰、按键表面有长期按压磨亮痕迹、缝隙里有细微灰尘、背夹金属处有划痕，侧面贴着磨损的中文频道标签“导播组 / 机位调度”，日常拍摄现场反复使用后的状态，\n道具独立展示，放置在浅木纹桌面上，\n自然窗光45°侧入，浅景深 f/2.8-f/5.6，柔和自然阴影，\n塑料注塑纹理清晰、橡胶按键微哑光、金属背夹自然反光不过曝、屏幕表面有细微指纹与划痕，\n日常使用痕迹可见、...\n当前分镜:\n项目: 恋综\n分组: 17\n时长: 14秒\n| 序号 | 画面描述 | 时长 | 景别 | 运镜 | 台词 | 音效 |\n|---|---|---:|---|---|---|---|\n| 1 | 大屏右侧实时词条逐行点亮，关键词条放大一拍；姜丹的眼神从震惊一点点变成兴奋。 | 6s | 屏幕特写 | 缓推 | 屏幕词条：『裴婧淑嗑瓜子？』<br>屏幕词条：『拖鞋哥原味瓜子』<br>屏幕词条：『顾怀安隐藏关系？』 | 音效：词条滴答点亮声、热度提示声 |\n| 2 | 姜丹握紧对讲机，身体前倾，目光锁住顾怀安所在机位；副导演等待指令。 | 4s | 姜丹近景 | 推近 | 姜丹：『所有机位跟住。』 | 音效：对讲机电流声、主控台按钮声 |\n| 3 | 副导演愣了一下，视线在裴婧淑和顾怀安两个画面间来回；姜丹没有移开视线。 | 4s | 双人中近景 | 横移 | 副导演：『跟谁？』<br>姜丹：『顾怀安。』 | 环境音：监控间短促应答声 |\n构图与连续性要求:\n1. 单镜头、单画幅、无宫格、无拼贴、无分屏、无字幕、无水印、无文字说明。\n2. 参考图只作为人物身份、服装、场景结构和道具尺度的约束，禁止把参考图界面、边框、多视角排版复制进成片。\n3. 人物必须使用参考图中的同一身份、脸型、发型、服饰状态和体态比例；远景也要保持人物与场景融合自然，不能像抠图。\n4. 道具尺度遵循真实透视，不夸张放大；除非分镜明确要求特写，否则不要让道具遮挡主体。\n5. 场景必须与参考图空间一致，只根据当前分镜改变机位、景别、人物动作和情绪。\n6. 只呈现当前分镜首帧最关键的一瞬，动作清晰、叙事可读、画面干净。",
+    "filePath": "/1782784147643/assets/3/d8cb336c-ba43-4414-8db1-b6e4ce83c9fe.jpg",
+    "duration": "14",
+    "state": "已完成",
+    "trackId": 1782837465287,
+    "reason": "",
+    "track": "17",
+    "videoDesc": "| 序号 | 画面描述 | 时长 | 景别 | 运镜 | 台词 | 音效 |\n|---|---|---:|---|---|---|---|\n| 1 | 大屏右侧实时词条逐行点亮，关键词条放大一拍；姜丹的眼神从震惊一点点变成兴奋。 | 6s | 屏幕特写 | 缓推 | 屏幕词条：『裴婧淑嗑瓜子？』<br>屏幕词条：『拖鞋哥原味瓜子』<br>屏幕词条：『顾怀安隐藏关系？』 | 音效：词条滴答点亮声、热度提示声 |\n| 2 | 姜丹握紧对讲机，身体前倾，目光锁住顾怀安所在机位；副导演等待指令。 | 4s | 姜丹近景 | 推近 | 姜丹：『所有机位跟住。』 | 音效：对讲机电流声、主控台按钮声 |\n| 3 | 副导演愣了一下，视线在裴婧淑和顾怀安两个画面间来回；姜丹没有移开视线。 | 4s | 双人中近景 | 横移 | 副导演：『跟谁？』<br>姜丹：『顾怀安。』 | 环境音：监控间短促应答声 |",
+    "shouldGenerateImage": 1,
+    "projectId": 1782784147643,
+    "flowId": null,
+    "index": 16,
+    "createTime": 1782837465734
+  },
+  "trackContext": {
+    "id": 1782837465287,
+    "videoId": 52,
+    "projectId": 1782784147643,
+    "scriptId": 3,
+    "state": "已完成",
+    "reason": null,
+    "prompt": "真人都市综艺幕后剧情片质感，真人实拍电影摄影，当代中国节目组监控间，16:9，14秒连续镜头，不切镜。使用角色参考：姜丹、副导演；使用场景参考：节目组监控间；使用道具参考：对讲机。只保留姜丹和副导演两名剧情人物，禁止无关人物、字幕、水印、LOGO、分屏、边框、AI感假面、肢体畸形。\n\n镜头从节目组监控间的大屏右侧开始，屏幕上实时热度词条逐行滴答点亮，右侧关键词条轻微放大一拍，依次出现可读中文词条：「裴婧淑嗑瓜子？」「拖鞋哥原味瓜子」「顾怀安隐藏关系？」；监控画面冷蓝光映在姜丹脸侧，她的眼神先震惊，瞳孔微缩，随后一点点变成兴奋，嘴角克制上扬。摄影机缓慢推近并轻微横移，焦点从屏幕词条平滑转到姜丹的眼睛，浅景深，屏幕光冷白，主控台按钮有微弱指示灯反光。\n\n第6秒左右，姜丹握紧对讲机，身体明显前倾，目光锁住顾怀安所在机位方向，手指压下对讲机按键，声音果断低沉：“所有机位跟住。” 对讲机传出短促电流声，主控台按钮声轻响。镜头继续推近到姜丹近景，保留她真实皮肤纹理、眼下细纹、自然碎发和衣料褶皱，表情从兴奋转为精准判断的掌控感。\n\n第10秒左右，摄影机横移带出副导演进入画面，形成双人中近景。副导演愣了一下，视线在监控大屏上裴婧淑和顾怀安两个画面区域之间来回扫动，手上动作停顿，迟疑地问：“跟谁？” 姜丹没有移开视线，仍盯着顾怀安所在机位，语气冷静而笃定：“顾怀安。” 副导演立刻反应过来，微微点头准备执行。环境音为监控间低频电流声、短促应答声、设备风扇声和热度提示声。\n\n摄影风格：live-action urban cinema, real human actors photography, contemporary Chinese urban setting, cinematic color science, natural light and practical lighting, shallow depth of field, handheld camera breathing, smooth Steadicam movement, film grain texture, motion blur for video, cinematic frame rate, non-CGI non-rendered。画面冷暖对比，屏幕冷光为主，桌面实用灯与控制台按钮形成局部暖点，高光不过曝，暗部保留层次，真实监控间空间感，紧张、兴奋、幕后操盘感逐步增强。",
+    "selectVideoId": null,
+    "duration": 14
+  },
+  "workDir": "C:\\Users\\16436\\Documents\\Codex\\2026-06-29\\steam-github-ai-2\\work\\Toonflow-app\\data\\repair\\2\\item_67"
+}

@@ -1,0 +1,47 @@
+# Dependencies and local caches
+node_modules/
+.cache/
+.eslintcache
+*.tsbuildinfo
+
+# Build outputs that can be regenerated
+build/
+out/
+dist/
+coverage/
+*.tgz
+
+# Local editor/system files
+.vscode/
+.idea/
+.DS_Store
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Runtime noise
+logs/
+*.log
+backups/
+
+# SQLite sidecar files; data/db2.sqlite is intentionally included after sanitizing.
+*.sqlite-shm
+*.sqlite-wal
+data/test.sqlite
+
+# Do not include nested git metadata from copied projects.
+.git/
+
+# Videos/audio are uploaded separately as release assets, not in the first code/resource push.
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.mp3
+*.wav
+*.flac
+*.aac
+*.m4a
